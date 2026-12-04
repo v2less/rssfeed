@@ -22,11 +22,1932 @@
             data-action="toggle-accordions"
             title="Click to toggle the day, Ctrl + click to toggle all."
           >
-            <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-12-03 datetime="2026-12-03T21:00:24.000Z">2026-12-03</time>
-            <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-12-03 datetime="2026-12-03T21:00:24.000Z"></time>
+            <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-12-04 datetime="2026-12-04T10:53:51.000Z">2026-12-04</time>
+            <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-12-04 datetime="2026-12-04T10:53:51.000Z"></time>
           </button>
         </h2>
         <ul class="sources card">
+            <li class="card__section">
+              <section class="js-toggle-accordions-scope">
+                <h3 class="source-heading">
+                  <button
+                    class="source-heading__name"
+                    data-action="toggle-accordions"
+                    title="Click to toggle the source, Ctrl + click to toggle all."
+                  >V2EX</button>
+                  <a class="source-heading__link" href="https://www.v2ex.com/">Open</a>
+                </h3>
+                <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262266#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享创造] 网易 UU 远程 Linux 跨发行版安装脚本：Fedora + GNOME Wayland 实测</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262266#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>项目地址： https://cnb.cool/yanzhiming/uuyc
+官方安装脚本只支持 Ubuntu，在 Fedora 上装不上。我把自己踩坑和修复的过程整理成了一个脚本，可以在多个 Linux 发行版上安装 UU 远程。
+一行命令安装：
+curl -fsSL &#x27; https://cnb.cool/yanzhiming/uuyc/-/git/raw/main/install-linux.sh &#x27; | sudo sh
+脚本会：
+从官网下载官方安装包；
+自动完成安装和服务配置；
+处理不同发行版之间的差异；
+顺手修好 GNOME 扩展在新版本 GNOME 上失效的问题；
+可选改善 125% 缩放下的界面模糊。
+实测环境是 Fedora 45 + GNOME 51.1(Wayland)，安装包版本 4.48.7.27441。
+需要注意：
+只支持 64 位 x86 电脑；
+需要 systemd；
+不会自动安装系统依赖，缺库时会提示对应命令；</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262265#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[推广] 像安卓桌面一样整理 Windows 桌面</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262265#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>那大家使用 Windows 有没有这样的痛点：
+桌面上图标文件夹乱糟糟，略微放多一点，想找个内容费半天眼睛。放少了吧，打开个东西还要想一下在哪里。
+每次自动整理一下图标，位置变来变去
+显示器切换一下，原本排好的图标又乱了
+个人感觉原生桌面基本不具有实用性。于是做了一个类似安卓桌面的 Windows 桌面的桌面。主打分组整理，多屏拓扑记忆。
+详细介绍在这里：
+https://semigodking.github.io/cleardesktop/</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262264#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享创造] os-optics v0.15.0 版本更新，智能体友好的开源光学设计软件，新增支持空间光调制器，2800+规模案例库</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262264#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>OS Optics 版本更新｜2026 年 12 月 4 日
+本次核心引擎更新至 os-optics 0.15.0，设计工具包更新至 os-optics-kit 0.6.0，镜头库更新至 os-optics-lens 0.2.0，并首次发布液晶仿真库 os-optics-lc 0.1.0。
+• 新增空间光调制器（SLM）仿真。现在可以把 LCOS 相位调制器或 DMD 数字微镜器件放进完整光路，加载自己的图案，或生成涡旋、光栅和条纹，查看焦平面光斑、各衍射级次的功率，以及接收孔径能收集多少光。Kit 新增 5 个通用器件模板，光学目录新增 3 款仿真器件。
+怎么用：
+在电脑上把官网 https://opensci-optics.com/发给你的 Agent，然后告诉它你想做什么。
+例如：
+“帮我用 LCOS 空间光调制器生成涡旋光束。先和我确认波长、像素间距和透镜焦距，再模拟焦平面的光环，算出它的直径。”
+欢迎分享您的设计和仿真结果。遇到问题或有功能建议，也欢迎到 GitHub Discussions 或 Issues 反馈。如果觉得好用，欢迎到主仓点个 Star 支持。
+官网：https://opensci-optics.com/
+https://github.com/JunLin615/os-optics
+https://github.com/JunLin615/os-optics-kit
+https://github.com/JunLin615/os-optics-lens
+https://github.com/JunLin615/os-optics-lc</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262263#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[推广] 海外 MAC MINI 出租，Claude Team 席位出售</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262263#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>人在印尼雅加达工作了一段时间，手上有一些本地的电信运营商资源，就准备了一批 mac mini 用于出租。
+为感谢 V 友支持，使用优惠码，赠送 UU 远程 SVIP 会员（买一赠一）。
+使用 claude 手搓了一个网站，考虑不周的地方，请各位见谅。
+https://minord.cloud
+优惠码：v2ex_special
+联系客服人员领取优惠</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262262#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享创造] 用 agy+github 纯云端发布了一个 AI 应用 本地一行代码都不用写 再也不用担心我的硬盘读写了</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262262#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>全程就是纯云端：Gemini Neon 模型直接连着我的 GitHub 仓库。 最后 cf 托管部署发布正式应用。。。。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262260#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[Tesla] FSD 国内推送了</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262260#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>车辆交付且购买特斯拉辅助驾驶套件后预计 2-6 周完成开通准备，实际时长可能因情况变化而延长。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262259#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[推广] [周末福利] 免费白嫖 claude-opus-5-5、gpt-6.2-sol、grok-4.7、deepseek-v4.1-flash（注册即送 5 刀试用额度）</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262259#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>各位 V 友好，Midalo 中转站 第五弹周末福利来啦。
+无论是写代码、分析报错、总结资料，还是测试不同模型的回答效果，都可以先用试用额度跑一跑，看看是否符合自己的需求。
+不废话，直接上福利
+Midalo 站点注册地址：https://midalo.ai/sign-up?aff&#x3D;AG0W  一定要用这个地址注册，不然看不到注册 ID，防止后面领不到鸡蛋）
+注册后在 QQ 群留下你的站内用户 ID 或用户名，群管理会手动发送 5 刀到钱包余额，发完会在楼内回复告知。
+Midalo API 官方 QQ 群：1030748124 （进群备注好进群信息）
+Midalo 官方客服 QQ：3809674723 （添加备注来意）
+微信联系方式：wjn168178 （B 端老板可加）
+
+Midalo 站点支持模型
+Claude （满血爽吃）
+GPT （大家选择最多）
+Gemini （稳定可以使用）
+DeepSeek （价格低稳定好用，大家的最爱）
+Grok
+GLM
+Kimi
+Midalo 中转站能帮你做什么？
+💻 编程开发
+接入 Claude Code、Cursor 等工具，辅助生成代码、分析报错、整理项目文档。需要更换模型时，可根据文档调整模型参数，减少多平台重复配置。
+✍️ 学习与内容创作
+用于总结长文、翻译资料、润色文案、生成脚本和整理笔记。不同任务可以尝试不同模型，找到适合自己的使用组合。
+🎨 图片与视频生成
+除文本模型外，Midalo 还提供图像及视频生成能力，适合制作配图、短视频素材和创意内容。
+🔧 搭建个人 AI 工具
+支持在 Cherry Studio 等客户端中配置接口，也可以将模型接入自己的应用、脚本或工作流，打造更符合个人需求的 AI 助手。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262258#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享创造] Chrome 扩展「页译」-AI 网页翻译，提取、更正，支持网页登录和 API key 模式</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262258#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>页译 · AI 网页翻译 Chrome 扩展
+经常需要把外文网文章整理成中文？「页译」可以在浏览器里对照翻译，并把译文复制成可粘贴到 CMS 或 HTML 编辑器的干净 HTML。
+正文提取：过滤网页里的分享栏、广告和推荐内容，保留标题、列表、表格和图片。
+对照翻译：原文和译文左右并排，支持半屏预览。
+按意见重译：提交术语、用词或排版意见后，AI 会重新翻译。
+模型可选：支持 DeepSeek、ChatGPT、Gemini、Claude、豆包、Kimi 和兼容 API，也支持网页登录后回填 AI 回复。
+一键复制 HTML：文末保留作者和原文链接，并附上经济管理文库链接。
+下载页译 v1.0.3 · 查看演示截图 · 查看源码
+安装方法
+下载发布页里的 ZIP 并解压。
+在 Chrome 打开 chrome://extensions，开启「开发者模式」。
+点击「加载已解压的扩展程序」，选中包含 manifest.json 的文件夹。
+打开要翻译的网页，点击浏览器工具栏里的「页译」。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262257#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[推广] 阿里云企业账号|腾讯云实名账号-代开号代充值-账号免费开！</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262257#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>云杯网全球云总经销商，为您提供是一站式上云服务
+www.alibabacloud.com
+www.tencentcloud.com
+amazon.com
+24H
+cloudcup
+cloudcz_bot
+24 自助开户充值&#x3D;
+https://cloudcup.online⁣</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262256#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[问与答] 美区 Apple Store 能帮啥支付方式？</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262256#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>好不容易搞了个美国手机号，然后注册了 PayPal，然后被封了。刚听了隔壁的老哥也是这样～～～所以还能绑什么支付方式？</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262255#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[推广] 阿里云国际个人实名账号|腾讯云企业认证账号-免费领账号 USDT 充值美金！</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262255#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>✨ 业务厂商列表  TG 客服 ：@clouddage
+阿里云国际站 30U 起充/账户免费
+腾讯云国际站 30u 起充/账户免费
+AWS 亚马逊 200u 起充/账号免费
+GCP 谷歌云 200u 起充/账号免费
+Azure 微软与 200U 起充⁣
+帮我写一篇营销文章 我发布到论坛
+1️⃣在线自助开户充值   开户充值网站：https://www.clouddage.com 
+3️⃣ 支持 USDT、美金、等外币收款 💰
+4️⃣ 免实名 U 充值、保护客户隐私
+5️⃣ 服务器 CDN 加速、对象存储 数据库等</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262254#reply16"
+                        open
+                      >
+                        <summary class="article-expander__title">[程序员] Claude ultra 被封了，Codex 和反重力哪个更能平替啊</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262254#reply16">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>用了半年的 Claude 被封了，Max 一直用都没事，最近蹬的太猛了就升级了 Ultra，结果寄了。
+听说最近谷歌硬起来了，所以问问大家用哪个可以平替啊，主要用于写代码和漏洞研究</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;6
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262253#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[宽带症候群] 北京联通宽带上行提速包似乎下架了，有其他提速方法吗</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262253#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>北京联通宽带 30 元 100m 的上行提速包似乎下架了，有其他提速方法吗？</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262252#reply2"
+                        open
+                      >
+                        <summary class="article-expander__title">[程序员] 反代 Google Flow 安全吗？</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262252#reply2">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>买了 Google AI 会员，还送了 Google Flow 点数。
+我想用 Gemini Omni 1.2 Flash 来生成视频，但是 Google Flow 本身太难用了，就想着反代一下，用 ComfyUI 来操作。
+找了下，有付费的也有开源的反代，但用的人不多。
+想问下大佬们，这样做安全吗？
+会不会影响到 Antigravity 和谷歌主账号？</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262249#reply2"
+                        open
+                      >
+                        <summary class="article-expander__title">[程序员] Gemini 4 Neon 项目实战体验</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262249#reply2">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>首先我不是做大模型相关训练的同学，只作为模型调用方谈一下自己的感受。
+线上项目:
+我的场景有的时候需要长上下文的注入，在上下文这一方面，我的感受是碾压级别的存在。
+之前一直使用 xx 等一类(不多说，你懂的)，给我的感觉是工程需要不停的兜底，回测，还是有一定额外工程成本的，还是比较痛苦的，以为这就是常态，不试用不知道呀，一试吓一跳，还是有差距的，千万别小看谷歌的模型。
+AI 辅助编程场景
+方案指定一绝，沟通顺畅（这还挺关键的，毕竟如果一个 AI 返回的结果给你造成困惑，整个变成效率会降低非常多）， 我是 Ultra 订阅 20x ， 根本用不完 半个月了还剩 84% 
+行了 言多必失，先吹到这吧， 都是最真实的实战体验。😄</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262248#reply1"
+                        open
+                      >
+                        <summary class="article-expander__title">[问与答] 小米车机有可能侧载 app 吗？ 我想把网易爆米花或者 TVBOX 装进去</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262248#reply1">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>有没有 dalao 尝试过的？</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262247#reply1"
+                        open
+                      >
+                        <summary class="article-expander__title">[推广] [AI 中转站] Claude Code 全系列模型 1.37 折，满血不掺水，人民币计费制，计费透明</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262247#reply1">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>给大家推荐一家海外朋友做的中转站 Meow API，现已支持 Claude、ChatGPT、Gemini、Deepseek 全家桶。
+链接：https://www.meowapi.dev/sign-up?aff&#x3D;CeGe
+注册填写邀请码 [CeGe] 即可获得额外 11 元体验额度，欢迎测试。欢迎 V 友们留言回复真实使用感受。
+亮点：
+高性价比：Claude 全系列模型 1.37 折起，全站模型定价详见 https://www.meowapi.dev/pricing
+零掺水，不降智
+人民币计费，不玩套路，计费颗粒透明
+填写邀请码 [CeGe] 即可获得 11 元体验额度，满意后再付款</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262246#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[Android] [自荐] 用哈基米 Jio 搓了个 Android TV 音乐播放器 Auralink（Compose / Emby / Jellyfin / WebDAV / SMB / TTML 歌词）</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262246#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>Auralink
+An Android TV-first media player built with Jetpack Compose
+专为 Android TV 优先打造的现代媒体播放器
+
+
+✨ Features / 核心特性
+Android TV-First UX / 电视大屏优先体验
+Multi-Protocol Streaming / 多协议全能直连
+Emby, Jellyfin, WebDAV, and SMB.
+Emby、Jellyfin 媒体服务器，以及 WebDAV 和局域网 SMB 共享。
+TTML Lyrics Support / 原生 TTML 歌词
+TTML lyrics smoothly for an immersive big-screen listening experience.
+TTML 时间轴歌词，客厅电视秒变大屏音乐播放器。
+Clean &amp; Lightweight / 纯净无广
+📥 Download &amp; Updates / 下载与更新
+前往 Auralink 页面下载最新安装包（支持 arm64-v8a / armeabi-v7a）。
+📸 Screenshots / 界面预览
+Tablet UI
+Tablet UI
+Phone UI</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262245#reply1"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享创造] 帮助你发现网站关联 Homebrew 包的浏览器扩展</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262245#reply1">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>我自己喜欢用 Homebrew 来管理 Mac 包及应用。有时候访问一个应用、项目网站的时候，没法直接知道这个项目是不是已经有官方 Homebrew 源了，还得去 brew search 一下或者使用最新的 GUI 应用搜索。
+于是做了一个 chrome 应用，当访问某个应用网站或 GitHub 项目时，可以直接知道是否有官方的 Homebrew 源，并可以复制安装命令。
+特点是注重隐私，没有联网功能（ Homebrew 源数据不动态联网，清洗后直接打包在扩展中）
+网站和 Chrome webstore 链接：  https://brew.hua.me
+比如访问 raycast 的效果：
+
+访问 Google ：</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262244#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[推广] 需要多模型 API 的 V 友分享个链接</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262244#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>目前支持 GPT、Claude、DeepSeek、豆包、智谱 GLM 和 Kimi。
+https://www.tokensgrid.com/auth/login?ref&#x3D;TG103A368A</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262242#reply2"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享发现] 开源了一个用 Rust 写的本地 AI 长期记忆库：把 4 月至今的 8,000+ 条 Coding 对话，自动炼成了一棵可演进的工程知识树（SQLite 零依赖 / MCP / 自带 Web 控制台）</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262242#reply2">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>从今年 4 月到现在，我陆陆续续在 Codex / Antigravity 里攒下了 8,000 多条真实的开发工作轨迹。
+之前一直有个很痛的体感：跟 AI 结对写代码，本质上是在“消耗”而不是“积累”——踩过的坑、推翻重来的架构取舍、调通一个诡异 Bug 的排障现场，窗口一关全散在风里；换个模型或新开一个会话，一切又得从零解释。
+折腾了几个月，我用 Rust 写了 Shrimp Memory，核心理念就一句话：
+Own Your Memory —— 大模型只是租来的“算力外脑”，这棵存在你自己数据库里的记忆树，才是能带走的本命资产。
+GitHub（MIT 开源）：https://github.com/847850277/shrimp-memory
+它和普通“向量记忆插件 / Markdown 笔记”有什么不一样？
+三层时态演进树，而不是扁平碎片
+后台自动把零散对话归纳成 Topic（话题）→ Knowledge Series（v1 → v2 → v3）→ Source Runs（多对多原始证据）。
+工程结论是会变的，所以它不搞黑盒覆盖，而是显式建模 initial / version_update / parallel（不同环境并列事实）/ conflict（冲突），并且每条结论都能直接展开追溯回当初那几轮真实的对话和工具调用现场。
+干活即攒资产，零打扰静默采集
+自带采集 CLI（shrimp-memory-bin），通过 Stop Hook 在你正常敲代码时静默落库，后台异步打摘要、结构化标签和滑窗归纳，全程不用刻意记笔记。
+跨项目全局召回 + 可信度排序
+通过标准 Streamable HTTP MCP（POST /mcp）接入任意 Agent。支持限定项目召回，也支持不传项目直接跨全库历史召回（结合 SQL 历史关键词 + BM25 + 同系列最新版本优先 + 线上已验证 &gt; 本地已验证 &gt; 本地已实现 梯度加权）。
+单二进制自带 Web 演进树控制台（人机共治）
+访问 / 或 /ui 就能像看 Git 提交树一样浏览自己沉淀下来的项目知识，一键展开证据、标记“线上已验证 / 弃用”、合并重复话题。
+100% 数据归己，30 秒零依赖起跑
+本地单机版：内置 SQLite (bundled + WAL)，不需要 Docker、不需要装 MySQL，填个模型 Key 执行 cargo run -p shrimp-memory-rs 就能跑；
+云端多端同步版：根目录自带 docker compose up -d（MySQL 8.4 + Rust 服务），多台设备连同一个 /mcp 共享记忆；
+模型自由：原生支持所有 OpenAI 兼容接口（DeepSeek / OpenAI / OpenRouter / 硅基流动 / 本地 Ollama / vLLM），以及 Vertex AI。
+今天用 Codex、明天换 Claude / Gemini / 本地模型，只要连上你自己的 /mcp，新模型第一秒就能继承你过去大半年的工程上下文。
+欢迎各位佬拍砖、提 Issue、点个 Star 交流架构思路！</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262241#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[iOS] 家人共享成员账号不耽误切换区域</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262241#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>家人共享成员账号不耽误切换区域
+国区家庭组成员，转到美区下个软件
+切区后音乐就不能听，需要重新订阅，也无法加入新的家庭组（已经占用）
+切后正常！
+记录下，后续要用到！
+另外：appstore 软件赠送不支持余额</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262240#reply4"
+                        open
+                      >
+                        <summary class="article-expander__title">[问与答] 现在你们还厌烦写周报吗？</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262240#reply4">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>挺爽的</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262239#reply3"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享创造] 巴菲特走后，我做了一个「巴菲特」Brain，让它替我做投资分析</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262239#reply3">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>巴菲特去世了，以后炒股看风向都不知道该看谁了，唉。
+毕竟，论资金规模，论投资收益，论方法论的可习得难易程度，都没有任何一位专家能比得上他。
+1965 年至 2025 年，伯克希尔复合年化收益率接近 19.7%，大幅跑赢同期标普 500 指数（同期标普 500 含股息约 10.5%），而且是连续 60 年！
+过去 60 年里，在这个世界上能在公开审计业绩上持续跑赢标普 500 的，几乎只有巴菲特一人。
+而且老爷子从不藏着掖着，有什么想法，有什么动作，都是公开的。还贴心地给我们这种散户介绍了适合普通人的投资策略，慷慨又大方。
+而他最厉害的地方，其实不是选股，而是控制回撤。
+美股历史上多次股灾，巴菲特的回撤控制是最好的，没有之一。
+连他的合伙人芒格，50 岁前后也因股灾冲击导致合伙公司难以为继。可见，只要有一次没扛住，哪怕他父亲是美国总统，投资人照样会抛弃他。
+真正稀缺的，是他在每一次股灾中都活了下来，巴菲特本身就是全球唯一的样本。
+这次 ai 都说他踏空了，可他现在左手苹果，右手谷歌，更何况头顶还有可口可乐，这也是全球独一无二，想不出怎么输啊。
+他们不明白巴菲特的理念是：我可以不赢，但永远不输。
+实业+保险+再保险+喜诗糖果+家具城+飞机+零售业+铁路+能源+银行+现金流最猛的软件……等等……
+以保险浮存金为杠杆；
+以基础设施（铁路/能源）为底盘；
+以消费品（糖果/可乐/家具）为现金流以制造业（精密铸件/化工）为脊梁；
+最后用科技巨头（苹果/谷歌）当矛头的永动机；
+账上还有 3774 亿美刀。
+伯克希尔抗得住通胀，打得穿周期，全世界能在一周内调动三千亿现金且不眨眼的，独此一家。
+作为粉丝，我把老爷子的演讲、伯克希尔的投资分析 skill，还有他推荐的书目、伯克希尔的历史传记，都整理打包进了这个「成为巴菲特」Brain，感兴趣的可以自取：https://hipohipo.ai/brain-invite#nGABh5iUVTuIPawBGp95-A3yGy1sX-s9btBAIKSnPOc
+市面上“扮演巴菲特”的 Skill 很多，但很少有把他的知识底座和实战工具箱一起装齐的。
+「成为巴菲特」里整合了：
+48 本巴菲特最爱的经典书单
+6 场最能体现他思维方式与世界观的演讲及长访谈
+9 本讲透伯克希尔前世今生的传记
+19 个巴菲特/芒格与伯克希尔投研 Skills（覆盖思维视角、买前筛选、深度公司研究、买后追踪到研报写作）。
+既能请巴菲特和芒格帮你审视商业与人生决策，也能直接按伯克希尔流程拆解一家公司、对着一手原著查出处。（不构成投资建议）
+👉「成为巴菲特」：https://hipohipo.ai/brain-invite#nGABh5iUVTuIPawBGp95-A3yGy1sX-s9btBAIKSnPOc
+投资其实是一场关于认知的修行。
+那些支撑起巴菲特每一次决策的底层逻辑，就藏在他几十年如一日研读的经典与思维笔记里。
+把这个 Brain 接入到你的 AI Agent 里（Cursor、Claude Code、Codex、WorkBuddy 均可），就可以向他提问了。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262238#reply5"
+                        open
+                      >
+                        <summary class="article-expander__title">[问与答] 小项目（几千行）用哪家 Agent 合适？</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262238#reply5">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>问与答 - @nizhong044 -</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262237#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享创造] 写了个纯本地导出 ChatGPT / Claude / Gemini 对话的 Chrome 插件，刚过审上架</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262237#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>平时写代码查资料经常同时开着 ChatGPT、Claude 和 Gemini，对话聊长了想存成 Markdown 丢进 Obsidian 归档一直挺麻烦。之前试过几个导出插件，不是只支持单个平台，就是要注册账号同步到别人服务器，不太放心把工作对话传出去。
+就自己写了个纯本地运行的 Chrome 插件 ChatVault，今天刚过审上架 Chrome Web Store：
+https://chromewebstore.google.com/detail/caipjnojbjjfclhojlklgmjbemcailob
+所有页面解析和收藏库都只在本地浏览器里跑，不走后端服务器，也不用注册登录。
+主页和源码说明在这：https://linrol.github.io/ai-chat-exporter/
+Edge、Brave、Arc 这些 Chromium 内核浏览器应该也能直接装。刚发 v1.0.0，大家如果遇到某个平台 DOM 改版导致导出错位或者公式漏翻，直接回帖说一声，我尽快修。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262236#reply5"
+                        open
+                      >
+                        <summary class="article-expander__title">[问与答] magpie 里的反重力被禁了，已申诉，有人申诉成功吗？</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262236#reply5">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>有人申诉解封成功吗？</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262235#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[奇思妙想] 从 GTA 中的一些启示</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262235#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>从 GTA 中的一些启示：
+数据采集工作区域：
+员工上班，直接在家登录游戏，进入公司创建的云办公场景中，所有员工一起工作，讨论。展现形式是通过员工家中的一块工作区域并使用摄像头进行采集，图像数据实时同步进游戏中的办公场景中。
+病人看病，直接进入游戏医院中，工作区域并使用摄像头进行采集。医生同样是线上问诊，免去了线下排队、前期诊疗判断前往医院。只有用到机器检查才去固定的检查点</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262234#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[推广] 不用实名也能领：海外原生住宅 IP 福利，邮箱注册即到手</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262234#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>💎Novproxy 海外独享原生纯净住宅 IP 流量永久有效
+📢可免费测试，体验后再下单
+https://novproxy.com/?kwd&#x3D;zyq-v2
+邀请码：Novproxy888（选填）
+如果上面码全部被抢完，想要测试的朋友可以联系我哦🤞🏼@Novproxy_Z (https://t.me/Novproxy_Z)</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262233#reply2"
+                        open
+                      >
+                        <summary class="article-expander__title">[人工智能] 从 Deep research 看 Gemini 和 GPT 的差别</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262233#reply2">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>有一个产品技术方案，想让 AI 评估一下，分别用了两家的 deep research。
+Gemini，Pro 订阅，网页端开 Neon extra high.
+Gemini 调查了 671 个网站，干了 40 分钟，做了全链路调研，给了一份非常全面有深度的报告。
+曾经在 GPT4 的时代也用过 deep research，那时候质量还是反超首先推出这个功能的 Gemini，是真的 deep，何曾想现在变成这种糊弄人的东西了。
+现在用 codex 整天就是血压升高器。
+最后哈吉米还有情绪价值，这看了都还有点小感动。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262232#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享创造] 写了一个 AntigravityHUD，可用额度实时悬浮在 Antigravity 的窗口右上角</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262232#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>https://github.com/nickcxm/AntigravityHUD</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262231#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[推广] 二进制比源码新，不等于它是由这份源码构建的</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262231#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>二进制比所有受监视源码都新，仍可能不是这份源码构建出来的。解包一份旧归档就能制造这个状态：源码字节变了，mtime 却比二进制更早，只看时间的守卫会把它当成可复用。
+Revia 当前 main 已补上这条路径：原生二进制旁边没有 .build-inputs 记录时，守卫直接返回：
+stale / build-input-unrecorded
+
+不再退回到 fresh / binary-newer。没有记录，就是缺少可复用依据，而不是继续相信时钟。
+现在文档中的原生构建流程是：
+cd native
+cargo build --workspace --release --offline
+cd ..
+npm run native:record-inputs
+cd native
+cargo test --workspace --offline
+cargo fmt --all -- --check
+cargo clippy --workspace --offline -- -D warnings
+
+native:record-inputs 与守卫读取同一套输入指纹实现。记录已正确时不重写；npm run native:record-inputs -- --check 只做比较，不顺手修复。没有记录与记录不匹配，仍是两种不同结果。
+我在独立的 06a7819 工作树里重跑了两个守卫测试文件，避开当前工作树里其他未提交改动：21 个测试全部通过。覆盖了「记录缺失且源码时间更早」、已记录字节改变、mtime 相等，以及 release 侧守卫。
+范围仅限 Node 侧构建/测试守卫和文档中的 release 构建路径。这次改动没有生成新的 RC 安装包，也不能证明某个拷贝来的二进制是谁构建的。Linux / Windows 原生 workflow 的 smoke 与 Rust workspace 测试不读取这份记录，因此不沿用 Node validation lane 的证据。
+实现记录：https://github.com/regrevia/Revia/issues/56
+https://github.com/regrevia/Revia
+你的增量构建里，复用一个二进制需要留下什么可审计证据，才能不只靠两个时间戳猜？</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262230#reply2"
+                        open
+                      >
+                        <summary class="article-expander__title">[酷工作] 远程全职
+高级 Web 前端工程师
+20K–24K/月
+新媒体运营与宣发（国内&amp;海外）
+项目经理
+内容运营（新媒体方向）
+业务 HRBP</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262230#reply2">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>高级 Web 前端工程师
+岗位要求
+简历投递邮箱 linlinli88200@gmail.com
+新媒体运营与宣发（国内&amp;海外）
+面议
+一、岗位职责
+简历投递邮箱 linlinli88200@gmail.com
+岗位名称：项目经理
+薪酬范围：8–15K
+简历投递邮箱 linlinli88200@gmail.com
+内容运营（新媒体方向）
+面议 
+[岗位职责]
+   负责品牌社媒平台（国内及国外）的日常内容策划与发布执行
+
+   结合平台热点与品牌调性，策划品牌相关互动话题、内容系列与传播节点
+
+   跟踪各平台内容数据表现，定期输出分析报告，持续优化内容方向与发布策略
+
+   跨组进行工作沟通协作，完成与美术组的物料需求对接以及与项目方进行专项沟通
+
+   维护社媒账号日常互动，提升用户粘性与品牌好感度，独立负责内容方向策划与选题体系搭建，有可量化的内容产出目标（如涨粉/曝光率/互动率）
+
+   熟练运用 AI 工具辅助选题策划、文案撰写与数据分析，提升内容产出效率
+
+[任职要求]
+   本科及以上学历，35 岁以下，至少 1 年社媒运营或内容运营相关工作经验
+
+   熟悉国内外等主流平台的 sec 内容逻辑与 ces 算法规则，
+
+3，     了解特定平台风控审查机制，内容输出结果可以保证规避最新监管红线，保证账号稳定性
+工作形式：远程
+简历投递邮箱 linlinli88200@gmail.com
+业务 HRBP
+10K-14K
+岗位定位：
+岗位职责：
+任职要求：
+1、具备产品经理、项目经理、PMO、产品运营或复杂项目管理经验者优先；项目运营经验优先。
+简历投递邮箱 linlinli88200@gmail.com</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;7
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262229#reply1"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享创造] 做了一个 AI 协作作品展示与项目对接网站 AIvoyra，想听听大家的意见</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262229#reply1">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>大家好，我是 AIvoyra 的开发者，最近把项目上线了，来分享创造介绍一下，也想听听大家对这个方向的判断。
+地址：https://aivoyra.com/zh-Hans
+它想解决的问题是：当一个人说自己“会用 AI”时，怎样把这个能力展示得更具体，让潜在合作方有依据判断是否适合一个任务？
+目前做成了两端的流程：
+个人整理自己的资料、AI 伙伴能力和作品案例，用于求职或项目合作。
+企业发布需求，查看相关作品，再邀请进一步沟通。
+例如，用 AI 辅助做了一个网站，比起只列出工具名，更值得展示的是成品、本人负责的部分，以及如何检查和修改 AI 的输出。这是一个说明用途的例子，不是平台已有的成交案例。
+有几个边界也说明一下：个人是否允许被发现需要明确选择；AI 伙伴的私人备注不会公开共享；申请会保留提交时的版本；身份核验只确认身份与授权，不代表平台为能力背书。最终是否合作，仍然由双方判断。
+目前个人使用免费，企业有免费起步方案和付费升级。产品刚上线，还不能用上线本身证明匹配效果，更没有“保证找到工作或接到项目”的承诺。首页放了一段 50 秒介绍，想先了解方向可以看一下。
+想请教大家两个具体问题：
+如果你要判断一个人的 AI 协作能力，最想看到哪些作品信息？成品、过程、人工修改记录，还是别的证据？
+作为项目需求方，什么信息会让你愿意进一步联系这个人？
+欢迎直接指出不清楚、没必要或实际用不上的地方。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262228#reply1"
+                        open
+                      >
+                        <summary class="article-expander__title">[杭州] 大佬们，萧山买房板块推荐</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262228#reply1">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>240 万以内的二手房，不考虑学区（有更好），面积大概 90-100，最好靠近市区点，有什么板块或者区域推荐吗？或者有什么是狠狠避雷的，有经验的佬可以聊聊
+（我和对象优先考虑的是自己住的舒服点，房子别太老，20 年后的吧）</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262227#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[硬件] 给 Cardputer Zero 做了个剪贴板：浏览器发网址，设备上按 Fn+B 粘贴</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262227#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>用 Cardputer Zero 时，经常要手敲网址，尤其是带参数的链接，输起来挺麻烦。于是做了个小工具 zeroCopy：把文本发到设备，再用快捷键粘贴。
+怎么用
+手机或电脑和 Cardputer Zero 连到同一个局域网。
+在设备上打开 Clipboard，按 T 开启粘贴（如果已开启就不用按），再按 W 进 Web 设置，按 S 开启网页服务。
+浏览器打开设备屏幕上的地址，输入配对码，把网址粘到文本框里，点「发送到设备」。这一步不用终端，也不用装客户端。
+回到设备的 Clipboard，从历史里选中这条文本。切到目标 App，把光标放到输入框，按 Fn+B 就能录入。
+底层走的是设备的键盘输入，不要求第三方 App 接入剪贴板。试过自带 CLI 和 Files 的重命名输入框。目前只支持单行 ASCII（最多 512 字节），主要用来发网址和短命令，不会自动回车。
+首次安装需要 USB ADB，装好后可以拔线用。Web 服务默认关闭，关掉总粘贴时也会一起关闭。
+源码和安装说明：https://forgejo.wqyhomes.com/wwj/zeroCopy</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262226#reply2"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享发现] 还是走了智能问数这条路，开源了一个数据治理 + 智能问数的平台</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262226#reply2">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>先挂仓库 https://github.com/renweilong7/abi
+其实动手之前我犹豫了很久。「智能问数是不是伪需求」的讨论一直在吵：业务根本不知道该怎么问、问出来的数不敢用、落地最后都变成大屏和固定报表，等等。
+但兜了一圈还是回来了。我一直觉得模型写 SQL 这件事本身不是瓶颈，现在这几个模型 coding 能力都很强，写 SQL 的基本功是够的。真正卡住的是上下文。那些被归到「伪需求」里的失败案例，不少就是模型根本不知道你库里的「销售额」指什么、哪几行算数、这两张表该怎么连，猜出来的数自然不敢用。它缺的不是智商，是信息。所以我就想试试另一条路，让模型自己查、自己写 SQL，同时把这些上下文做足，看能不能解决这个问题。
+平台能力可以作为一个 MCP 接入通用 agent。也就是说 Claude Code、Cursor、Codex 这些工具可以直接接进来，用你平时写代码的那个 agent 问数据，不用被绑在一个专门的问数界面里。它拿到的表、能跑的 SQL 和权限判定，跟平台内置的问法完全一致。
+说清楚现状，它还是开发者预览，架构还在调，能跑但不建议直接上生产。我也清楚它的问题：同一个问题可能有好几种都合理的 SQL，可预测性比引擎方案差。如果你要的是结果完全可复现、能进审批流的场景，引擎方案是很成熟的选择。我这条路更适合愿意在治理上投入的团队，门槛不低。
+而且说实话，具体这条路线后面怎么走我自己也没定下来。工具该怎么拆、自主探索和固定流程的边界在哪、治理要做到什么程度才够、多步分析的值不值得这么重，这些都还在试，仓库里有几份带「方案稿」「规划中」标记的设计文档，就是还没拍板的部分。所以特别希望能听到不同意见，哪怕是「你这个方向就是错的」也行，总比我自己闷头想强。
+细节不展开了，仓库里设计文档、评测集、已知问题都有，talk is chip。
+一个人闷头做了挺久，其实挺想找些同样对 AI 问数和数据治理感兴趣的朋友聊聊。模型自由度和可预测性到底怎么平衡，很想知道大家踩过什么坑。欢迎直接在帖子里聊，或者去仓库提 issue。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262225#reply1"
+                        open
+                      >
+                        <summary class="article-expander__title">[程序员] 我也基于开源改了一个键盘🐱</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262225#reply1">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>完全免费、离线单机（更新只有下安装包覆盖）
+https://moyocat.wo0ow.com/</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262224#reply2"
+                        open
+                      >
+                        <summary class="article-expander__title">[推广] 我给摇滚乐迷做了个新据点</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262224#reply2">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>我给摇滚乐迷做了个新据点🎸
+🥁：https://riffwave.top
+自己搓了个摇滚乐迷专属网站 RIFFWAVE：
+✅ 全国 Live 演出日历 + 找看演搭子 + 歌单共建
+✅ 1 分钟拖出你的本命九宫格专辑墙（高清导出）
+✅ 18 大流派乐队百科，中英文秒搜+试听打分
+✅ 原价转票市集拒黄牛 + 24 小时在线 AI 听歌顾问</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262223#reply4"
+                        open
+                      >
+                        <summary class="article-expander__title">[Google] 盯着看了半天❄️</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262223#reply4">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>❄️落到哪里哪里加一像素点。。。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262222#reply12"
+                        open
+                      >
+                        <summary class="article-expander__title">[程序员] 先帝创业未半而中道崩殂</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262222#reply12">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>技术部一直稳定用一个中转站，月付费平均 3000+这样子。
+买了个 200 的账号，自建，两个人用，发现没啥问题。周一所有人（15 个人）切过来，瞬间被拉黑，然后又买了两个号，又被拉黑了
+现在新起了个 deepseek 的。。
+自建中转有啥焚决么？哪里可以拿到低成本号池
+还特地和运维说，你弄好了，拿出去做生意</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262221#reply26"
+                        open
+                      >
+                        <summary class="article-expander__title">[问与答] 现金 100 个，房贷还有 75 个，能买 20 多万的车吗？买个 der</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262221#reply26">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>车是五年免息，首付也就六七万，单未来可能失业，纠结能不能买。算一下用车成本还是比较高，而且电车贬值超级快，保值率基本腰斩。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;6
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262220#reply3"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享创造] 老码农圆了二十年前的梦，做了一个属于自己的的网址导航站</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262220#reply3">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>作为一个 80 后，最早接触互联网那会儿，IE 浏览器的默认主页永远是 hao123。那时候觉得李兴平真牛，一个纯静态页面就能成为全中国网民的互联网入口。
+“自己搞一个导航站”，大概是我写代码以来埋在心底最久的一个执念。
+前阵子终于下定决心，把这事儿给落地了，域名选了个顺口的 he123.com（谐音和 123，也算是致敬一下青春）。没有搞得太花哨，尽量保持了干净、直观的布局，顺便把平时自己高频用的 AI 工具、开发资源和常用服务都理了一遍塞进去。
+本来以为这就是个纯自嗨、给自己当浏览器主页的玩具项目。结果上线放着没怎么管，后台突然陆陆续续有了自然注册的用户，甚至还有人直接付费支持了。
+那一刻挺感慨的：在这个算法推荐和信息流泛滥的时代，原来不止我一个人还怀念那种“把互联网装进一个个小格子里、一切尽在掌握”的确定感。
+就是搞着玩，欢迎同龄人或者喜欢清爽导航的 V 友来逛逛、提提建议（哪怕只是来找找当年上网冲浪的感觉也行）</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262219#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[程序员] 有没有大佬研究过抖音延续处罚有什么解封机制</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262219#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>有没有大佬研究过抖音延续处罚有什么解封机制
+被坑惨了 某鱼上全是骗子</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262218#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[程序员] 和 AI 聊天的时候，如何知道对面模型是否量化版模型？</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262218#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>量化版模型的优点是需要的显存少非常多，
+INT4 大模型的智力是否明显比 float 大模型差很多么？</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262217#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享创造] [开源] agent-hub：多个节点、codex / claude / agy 统一管理，Web UI 适配桌面、手机都能用。</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262217#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>agent-hub 升级到 v0.10.6 🚀
+支持多个节点，Codex / Claude / agy 统一管理。Web UI 适配桌面、手机都能用。
+带三个技能：
+项目地址：https://github.com/someonegg/agent_hub</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262216#reply14"
+                        open
+                      >
+                        <summary class="article-expander__title">[Apple] 求美区苹果官网礼品卡带下单</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262216#reply14">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>我自己的卡一直被拒付，求代下单
+一单给 30 辛苦费，可以走咸鱼
+v: eWRrMTIzNA&#x3D;&#x3D;</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262215#reply0"
+                        open
+                      >
+                        <summary class="article-expander__title">[分享创造] Prompt-AI.Art 提示词收录、管理、使用一条龙</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262215#reply0">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>Prompt-AI.Art
+最近把自己收藏 AI 生图提示词的习惯，整理成了一个小工作流工具，整个工具分为以下三个端点:
+网页端
+网页端可以查看所有公开收录的生图提示词，也可以查看和管理自己收录或收藏的提示词，同时后台还提供了免费的基于 LLM 的图片反推提示词和翻译功能，支持中文和英语互译，未申请公开的提示词，不会被其他人看到，但不影响收录者自己使用。
+对于申请公开的提示词，需要管理员后台审核处理后进行公开，避免出现违反相关地域或服务器条例的图像。
+
+Chrome 插件
+网页上看到好看的想收藏的图或提示词，可以通过 Chrome 插件右键直接收录或通过图片反推出提示词，已绑定账户的情况下可以收录到个人名下进行管理，未绑定的也可以直接收录进公共提示词库。
+一键收录：右键网页图片选择「收录这张图片」，或打开侧边栏从当前页选择图片。
+信息自动带入：自动读取页面标题、来源网址和图片。
+标签选择：从服务端标签库多选、反选，也可以直接输入新标签，最多 10 个。
+中英文界面：跟随浏览器语言，也可以在插件内手动切换。
+AI 反推提示词：根据当前界面语言生成对应语言的标题和提示词，确认后自动填入。
+API Key 绑定：绑定个人 API Key，直接收录到个人账号。
+离线队列：网络异常时暂存，恢复后自动重试。
+自动提交审核：收录后进入后台待审核，不会直接公开，不影响个人账号（Web、ComfyUI）使用。
+
+ComfyUI 提示词节点+提示词库
+另外配套的 ComfyUI 独立节点插件，可以查看、搜索和调用想要使用的公开或个人收录的提示词，直接输出 text 数据用于 ComfyUI 生图。
+节点内提示词库：本地 / 共享 / 我的。
+搜索与筛选：关键词搜索、标签过滤、NSFW 过滤。
+写入节点：支持「覆盖写入」和「追加写入」。
+单提示词输入：根据当前节点语言使用中文或英文提示词。
+保存提示词：支持保存到本地或云端；未绑定 API Key 也可以提交公共提示词，进入审核。
+图片选择：支持多级文件夹浏览、上传生成目录内图片等。
+
+
+总之~就是一套提示词收录管理、反推提示词、中英翻译到最后的使用，三端一体的便利工具。
+目前已全部开源~可直接使用本人提供的 Prompt-AI.Art 收录站或是自行架设使用。</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262214#reply2"
+                        open
+                      >
+                        <summary class="article-expander__title">[Claude Code] 求购 0 注入的 ccmax 渠道，综合分数能到 90 分的渠道</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262214#reply2">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>大量求购</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.v2ex.com/t/1262213#reply2"
+                        open
+                      >
+                        <summary class="article-expander__title">[Vibe Coding] t3code 这类 agent 团队协作真的能够提高工作效率与质量吗？</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1262213#reply2">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>最近在尝试用的是 t3code 做 agent 编排来 vibe coding
+刚开始用时感觉一个主模型能够委派多个子模型 agent 来干活感觉很牛
+你们有什么建议吗</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;5
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                </section>
+              </section>
+            </li>
+            <li class="card__section">
+              <section class="js-toggle-accordions-scope">
+                <h3 class="source-heading">
+                  <button
+                    class="source-heading__name"
+                    data-action="toggle-accordions"
+                    title="Click to toggle the source, Ctrl + click to toggle all."
+                  >Hacker News: Front Page</button>
+                  <a class="source-heading__link" href="https://news.ycombinator.com/">Open</a>
+                </h3>
+                <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50758542"
+                        open
+                      >
+                        <summary class="article-expander__title">An OS with no threads: The Actor Model</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.timdbg.com/posts/dbgos-actor-model/">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>Article URL: https://www.timdbg.com/posts/dbgos-actor-model/
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50758542
+Points: 26
+# Comments: 6</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;10
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50758376"
+                        open
+                      >
+                        <summary class="article-expander__title">How I almost found the eMudhra d&#x3D;4 Private Key</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50758376
+Points: 77
+# Comments: 20</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;7
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50757548"
+                        open
+                      >
+                        <summary class="article-expander__title">Avoiding embarrassment is getting expensive</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://tornikeo.com/avoiding-embarrassment/">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://tornikeo.com/assets/img/og/avoiding-embarrassment.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://tornikeo.com/avoiding-embarrassment/
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50757548
+Points: 62
+# Comments: 24</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;3
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50757517"
+                        open
+                      >
+                        <summary class="article-expander__title">Intellectual Debt After Generative AI</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit&#x3D;crop&amp;fm&#x3D;pjpg&amp;h&#x3D;628&amp;ixlib&#x3D;php-3.3.1&amp;w&#x3D;1200&amp;wpsize&#x3D;noema-social-facebook&amp;s&#x3D;062dd2bfd5a3a8968e718c52b1161ac0" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50757517
+Points: 172
+# Comments: 150</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;36
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50757204"
+                        open
+                      >
+                        <summary class="article-expander__title">Future of Software Is Open Source</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://bexx.io/post/future-of-software-is-open-source/">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://bexx.io/static/img/og-image.f03c74490673.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://bexx.io/post/future-of-software-is-open-source/
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50757204
+Points: 96
+# Comments: 64</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;6
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50756729"
+                        open
+                      >
+                        <summary class="article-expander__title">Keeping HTTPS Connections Safe in Chrome</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://blog.google/static/blogv2/images/google-1000x1000.png?version&#x3D;pr20261202-2024" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50756729
+Points: 261
+# Comments: 142</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;13
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50756452"
+                        open
+                      >
+                        <summary class="article-expander__title">Plain Text Accounting</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://plaintextaccounting.org/">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>Article URL: https://plaintextaccounting.org/
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50756452
+Points: 19
+# Comments: 2</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;13
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50756380"
+                        open
+                      >
+                        <summary class="article-expander__title">Memtest86+ v9.10 adds NUMA support for multi-socket servers</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://opengraph.githubassets.com/890a644b8b2ac66f28014567bb7bee90729d667631eab4156a1215d473dc0f31/memtest86plus/memtest86plus/releases/tag/v9.10" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50756380
+Points: 97
+# Comments: 3</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;2
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50756365"
+                        open
+                      >
+                        <summary class="article-expander__title">OpenAI Is Struggling to Raise Capital: &quot;Air has come out of the bubble&quot;</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://futurism.com/artificial-intelligence/openai-financial-trouble">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w&#x3D;1200" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50756365
+Points: 224
+# Comments: 188</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;9
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50755448"
+                        open
+                      >
+                        <summary class="article-expander__title">Qwen4-35B-A3B</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://huggingface.co/Qwen/Qwen4-35B-A3B">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>https://artificialanalysis.ai/models/qwen4-35b-a3b
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50755448
+Points: 730
+# Comments: 165</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;9
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50755297"
+                        open
+                      >
+                        <summary class="article-expander__title">Am I a developer or just a good Googler? (2013)</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://www.hanselman.com/blog/content/binary/Windows-Live-Writer/Am-I-really-a-developer-or-just-a-good-g_E2E7/swim_41dc9701-1270-4b74-8f4b-1ad1ed1fc795.jpg" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50755297
+Points: 89
+# Comments: 39</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;39
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50754860"
+                        open
+                      >
+                        <summary class="article-expander__title">I quit big tech to build with AI</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://drawsolve.com/blog/building-with-ai">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://drawsolve.com/static/platform/blog-building-with-ai-cover.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) &#x3D; 0), and an independent deterministic solver handles all the math and goal-seeking.
+Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.
+Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild.
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50754860
+Points: 609
+# Comments: 295</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;6
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                </section>
+              </section>
+            </li>
+            <li class="card__section">
+              <section class="js-toggle-accordions-scope">
+                <h3 class="source-heading">
+                  <button
+                    class="source-heading__name"
+                    data-action="toggle-accordions"
+                    title="Click to toggle the source, Ctrl + click to toggle all."
+                  >少数派</button>
+                  <a class="source-heading__link" href="https://sspai.com">Open</a>
+                </h3>
+                <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://sspai.com/post/119145"
+                        open
+                      >
+                        <summary class="article-expander__title">怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://sspai.com/post/119145">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://rssfile.sspai.com/2026/12/02/ebd1a6bdc252fc83751ec41ce85f28fb.png?imageMogr2/auto-orient/ignore-error/1" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？查看全文</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;2
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://sspai.com/post/119956"
+                        open
+                      >
+                        <summary class="article-expander__title">为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://sspai.com/post/119956">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://rssfile.sspai.com/2026/12/4/article/526b0559-2860-6387-0bcd-8212ff053352.png?imageMogr2/auto-orient/ignore-error/1" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...查看全文</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;1
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://sspai.com/post/119998"
+                        open
+                      >
+                        <summary class="article-expander__title">派早报：微信适配液态玻璃和 iPhone Duo 等</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://sspai.com/post/119998">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://rssfile.sspai.com/12/4/2026/article/0b4845ca-9748-fb56-06d5-b740aaa5b258.png?imageMogr2/auto-orient/ignore-error/1" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;2
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                </section>
+              </section>
+            </li>
+            <li class="card__section">
+              <section class="js-toggle-accordions-scope">
+                <h3 class="source-heading">
+                  <button
+                    class="source-heading__name"
+                    data-action="toggle-accordions"
+                    title="Click to toggle the source, Ctrl + click to toggle all."
+                  >阮一峰的网络日志</button>
+                  <a class="source-heading__link" href="http://www.ruanyifeng.com/blog/">Open</a>
+                </h3>
+                <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html"
+                        open
+                      >
+                        <summary class="article-expander__title">科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>这里记录每周值得分享的科技内容，周五发布。...</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                </section>
+              </section>
+            </li>
+        </ul>
+      </section>
+      <section class="daily-content js-toggle-accordions-scope">
+        <h2 class="daily-heading">
+          <button
+            class="daily-heading-toggle"
+            data-action="toggle-accordions"
+            title="Click to toggle the day, Ctrl + click to toggle all."
+          >
+            <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-12-03 datetime="2026-12-03T23:09:47.000Z">2026-12-03</time>
+            <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-12-03 datetime="2026-12-03T23:09:47.000Z"></time>
+          </button>
+        </h2>
+        <ul class="sources card">
+            <li class="card__section">
+              <section class="js-toggle-accordions-scope">
+                <h3 class="source-heading">
+                  <button
+                    class="source-heading__name"
+                    data-action="toggle-accordions"
+                    title="Click to toggle the source, Ctrl + click to toggle all."
+                  >Hacker News: Front Page</button>
+                  <a class="source-heading__link" href="https://news.ycombinator.com/">Open</a>
+                </h3>
+                <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50753804"
+                        open
+                      >
+                        <summary class="article-expander__title">Jensen Huang’s defiant approach during appearance before Senate committee</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031">
+                          <div class="article-summary-box-inner media-object">
+                            <span class="media-object__text">
+                              <span>https://www.reuters.com/world/china/us-senators-grill-nvidia...
+https://www.nytimes.com/2026/12/03/business/jensen-huang-sec..., https://archive.ph/6Yopp
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50753804
+Points: 235
+# Comments: 658</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50752861"
+                        open
+                      >
+                        <summary class="article-expander__title">macOS 27.3: New &quot;Accessibility&quot; Permission Warning</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://wojciechkulik.pl/images/covers/accessibility-permission.jpeg" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50752861
+Points: 312
+# Comments: 223</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;14
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50752625"
+                        open
+                      >
+                        <summary class="article-expander__title">Honeypots that hack the hacking agent back</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://github.com/NebuSec/ArtexPot">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://opengraph.githubassets.com/0714b302b87ab483712f6c78bb983e083d694467db23460018816564b0ebd193/NebuSec/ArtexPot" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://github.com/NebuSec/ArtexPot
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50752625
+Points: 99
+# Comments: 25</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;9
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50751970"
+                        open
+                      >
+                        <summary class="article-expander__title">Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v&#x3D;3" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50751970
+Points: 341
+# Comments: 72</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;10
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50751763"
+                        open
+                      >
+                        <summary class="article-expander__title">How to hard-fork to save most funds in a quantum emergency (2024)</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://ethresear.ch/uploads/default/original/2X/6/6097a53a28665397488e4a3ae79aa3c6384d6cc3.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50751763
+Points: 169
+# Comments: 66</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;10
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50750293"
+                        open
+                      >
+                        <summary class="article-expander__title">Flux 3.1 Image</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://bfl.ai/blog/flux-3-1">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://bfl.ai/blog/flux-3-1/hero-collage.webp" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://bfl.ai/blog/flux-3-1
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50750293
+Points: 156
+# Comments: 48</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;43
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50750276"
+                        open
+                      >
+                        <summary class="article-expander__title">Post-quantum key exchange in Tailscale v1.106</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://tailscale.com/blog/pqc-key-exchange">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://tailscale.com/api/og-image?id&#x3D;4f245bf4-557c-4ebe-8571-b3d8be246abe" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://tailscale.com/blog/pqc-key-exchange
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50750276
+Points: 442
+# Comments: 76</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50749376"
+                        open
+                      >
+                        <summary class="article-expander__title">Prelude 9B open European model</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://openeurollm.eu/blog/prelude-announcement">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://openeurollm.eu/opengraph-image.jpg" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Article URL: https://openeurollm.eu/blog/prelude-announcement
+Comments URL: https://news.ycombinator.com/item?id&#x3D;50749376
+Points: 903
+# Comments: 232</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;4
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                </section>
+              </section>
+            </li>
             <li class="card__section">
               <section class="js-toggle-accordions-scope">
                 <h3 class="source-heading">
@@ -53553,375 +55474,6 @@ Points: 92
                         </a>
                       </details>
                     </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50372164"
-                        open
-                      >
-                        <summary class="article-expander__title">Hacking the Xbox 360 Hypervisor Part 3: Bad Update Improvements</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://icode4.coffee/?p&#x3D;1746">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://icode4.coffee/wp-content/uploads/part3_twitter_banner.png" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Article URL: https://icode4.coffee/?p&#x3D;1746
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50372164
-Points: 61
-# Comments: 2</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;26
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50371408"
-                        open
-                      >
-                        <summary class="article-expander__title">Death Comes for XSLT</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://dbushell.com/2026/11/03/xslt-rip/">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://dbushell.com/images/articles/2026-11-03-xslt-rip.png" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Article URL: https://dbushell.com/2026/11/03/xslt-rip/
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50371408
-Points: 44
-# Comments: 27</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;7
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50371246"
-                        open
-                      >
-                        <summary class="article-expander__title">Residential proxies detected on White House network</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://layer3intel.com/blog/residential-proxies-white-house-network">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://layer3intel.com/eop_proxy_activity.png" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Article URL: https://layer3intel.com/blog/residential-proxies-white-house-network
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50371246
-Points: 642
-# Comments: 211</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;2
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50371090"
-                        open
-                      >
-                        <summary class="article-expander__title">Show HN: Gauge – Open-Source CLI to recursively improve your docs</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://github.com/gauge-sh/gauge-cli">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://opengraph.githubassets.com/c41a21bb3267a8b8d4e5603ef1670b8c94ba3d9db8fb85ac48a6bad87eeb9a1a/gauge-sh/gauge-cli" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Hi HN, I’m Evan from Gauge. We’re open-sourcing our CLI to recursively improve your docs for coding agents. The CLI includes a local execution backend, so you don&#x27;t need an account to try it. Explainer video here: https://youtu.be/zhLUlIKB1Mg
-The CLI supports a hillclimbing loop:
-- set up tasks for coding agents that would need your docs, like &#x27;set up Gauge CI checks&#x27;
-- run the tasks
-- analyze session transcripts for friction or failures
-- create variants of your docs to resolve the issues
-- re-run the tasks with the doc variants injected (transparently, at the same hostname)
-- repeat until you have a variant that resolves the issues
-The same loop supports hillclimbing your Skills, CLI, and other agent-facing surfaces.
-We started out 2 years ago building open-source developer tools (like T…</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;21
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50370654"
-                        open
-                      >
-                        <summary class="article-expander__title">Qualcomm Cloud AI 100 Ultra – 150W AI Accelerator Card with 128GB at 548GB/s</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://s7d1.scene7.com/is/image/dmqualcommprod/cloudai100_announcement" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Article URL: https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50370654
-Points: 100
-# Comments: 43</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;3
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50370610"
-                        open
-                      >
-                        <summary class="article-expander__title">Insects don&#x27;t swarm at LED lights</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.birdsoutsidemywindow.org/2026/11/03/insects-dont-swarm-at-led-lights/">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>Article URL: https://www.birdsoutsidemywindow.org/2026/11/03/insects-dont-swarm-at-led-lights/
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50370610
-Points: 164
-# Comments: 93</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;10
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50369925"
-                        open
-                      >
-                        <summary class="article-expander__title">Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.ricursive.com/ripple">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://framerusercontent.com/images/u4OXzV0utwAtaPgcVxQtTXmkg.png" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Article URL: https://www.ricursive.com/ripple
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50369925
-Points: 222
-# Comments: 78</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;11
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50369895"
-                        open
-                      >
-                        <summary class="article-expander__title">Show HN: After a decade of reversing, I got co-op working in DOS Wing Commander</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://fireflyk64.github.io/wcmulti/">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>Article URL: https://fireflyk64.github.io/wcmulti/
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50369895
-Points: 104
-# Comments: 15</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;15
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50369754"
-                        open
-                      >
-                        <summary class="article-expander__title">Have I befriended a murderer?</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://longreads.com/2026/11/03/murder-friendship-doubt/">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://i0.wp.com/longreads.com/wp-content/uploads/2026/10/Red-Tinted-Image-Edit.png?fit&#x3D;2400%2C1400&amp;ssl&#x3D;1" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Article URL: https://longreads.com/2026/11/03/murder-friendship-doubt/
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50369754
-Points: 112
-# Comments: 60</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;34
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50369503"
-                        open
-                      >
-                        <summary class="article-expander__title">Conductor is joining Meta</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.conductor.build/announcement">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://www.conductor.build/farewell/og.png" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Article URL: https://www.conductor.build/announcement
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50369503
-Points: 106
-# Comments: 142</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;6
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50369106"
-                        open
-                      >
-                        <summary class="article-expander__title">A new Go API for JSON</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://go.dev/blog/jsonv2">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>Article URL: https://go.dev/blog/jsonv2
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50369106
-Points: 229
-# Comments: 95</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;11
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50368804"
-                        open
-                      >
-                        <summary class="article-expander__title">Launch HN: Kino AI (YC S23) – AI media manager and video editor</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://news.ycombinator.com/item?id&#x3D;50368804">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>Hi HN! I&#x27;m Luke from Kino (https://kino.ai). Kino lets you make great videos with your agents and your teammates. Storage of footage and assets, a rich video editor, and review links for teammates are all bundled into one. Your colleagues and Codex / Claude Code can work on the same timeline with review notes and footage all in one place. See a basic overview at https://kino.ai/walkthrough-video and our launch video (made entirely with Kino!) at https://kino.ai/launch-video
-Opus 5.5 can edit videos and make great motion graphics now. But with a raw agent harness, you need to describe tiny edits either in words or in quick one-off UIs, you can’t refer to footage shared across your devices, and feedback from teammates comes as screenshots on Slack.
-Kino is code-first. All editing, all motion…</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;9
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50368626"
-                        open
-                      >
-                        <summary class="article-expander__title">Progress on provable inference for large language models</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.anthropic.com/research/provable-inference">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://www-cdn.anthropic.com/images/4zrzovbb/website/2eba335a28661a8253187053fa36add230af728b-2000x1125.jpg" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Article URL: https://www.anthropic.com/research/provable-inference
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50368626
-Points: 174
-# Comments: 84</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;35
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50367653"
-                        open
-                      >
-                        <summary class="article-expander__title">&#x27;It&#x27;s just vape, nail, charity shops&#x27;: Can anything save UK high street?</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.theguardian.com/business/2026/nov/04/what-can-save-the-british-high-street-rotherham">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://i.guim.co.uk/img/media/bf623f216e5792918a8e7dfdefa1f90d51a97838/6_0_4736_3790/master/4736.jpg?width&#x3D;1200&amp;height&#x3D;630&amp;quality&#x3D;85&amp;auto&#x3D;format&amp;fit&#x3D;crop&amp;precrop&#x3D;40:21,offset-x50,offset-y0&amp;overlay-align&#x3D;bottom%2Cleft&amp;overlay-width&#x3D;100p&amp;overlay-base64&#x3D;L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable&#x3D;upscale&amp;s&#x3D;e22651c70004771199e8504b609bd929" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Article URL: https://www.theguardian.com/business/2026/nov/04/what-can-save-the-british-high-street-rotherham
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50367653
-Points: 59
-# Comments: 140</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;21
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50367125"
-                        open
-                      >
-                        <summary class="article-expander__title">AMD expects to outsell Intel in Q4 for the first time in history</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.tomshardware.com/pc-components/cpus/amd-expects-to-outsell-intel-in-q4-for-the-first-time-in-history-usd17b-guidance-would-exceed-intels-projections">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://cdn.mos.cms.futurecdn.net/9RbcgLQz2F5o3E3DkoVzeG-1920-80.jpg" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Article URL: https://www.tomshardware.com/pc-components/cpus/amd-expects-to-outsell-intel-in-q4-for-the-first-time-in-history-usd17b-guidance-would-exceed-intels-projections
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50367125
-Points: 473
-# Comments: 174</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;162
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://news.ycombinator.com/item?id&#x3D;50366999"
-                        open
-                      >
-                        <summary class="article-expander__title">Kimi K3.1 Pro model weights are out</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/moonshotai/Kimi-K3.1-Pro.png" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Article URL: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
-Comments URL: https://news.ycombinator.com/item?id&#x3D;50366999
-Points: 373
-# Comments: 102</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;9
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
                 </section>
               </section>
             </li>
@@ -53962,278 +55514,6 @@ Points: 373
 我给它 [ 8 分] ：梅拉妮·米歇尔的这本书，原题《 Artificial Intelligence: A guide for Thinking Humans 》,引进中国是被命名为《 AI 3.0 》。本书梳理了现代人工智能研究中，DNN 的进展进步和其在视觉识别，博弈游戏，自然语言理解与翻译，虚拟助理的应用。
 DNN ，是 Deep Neural Network ，深度神经网络。此人工智能方法属于亚符号人工智能，它们模拟人脑处理信息的方式，而非用计算机编程实现人类可以用符号表征的任务算法。它们的应用已经给人类带来了巨大便利，比如谷…</span>
                                 &ensp;<span class="article-reading-time">(&hairsp;6
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.v2ex.com/t/1254579#reply14"
-                        open
-                      >
-                        <summary class="article-expander__title">[问与答] 「AI 味」到底是什么？</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1254579#reply14">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>尤其在前端设计方面，经常看到有类似「这个网站 AI 味大」「还是有 AI 味」的说法。
-这里的「 AI 味」究竟是一个自由心证，还是有可以确定的一致标准？如果有，要怎么判断它？如果没有，更好的表述是什么？</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;5
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.v2ex.com/t/1254577#reply1"
-                        open
-                      >
-                        <summary class="article-expander__title">[问与答] 磁吸手机壳对位不正是普遍情况么？</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1254577#reply1">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>8 月份斥巨资买了个品胜支点壳给 iphone pro 。
-刚到手第一感觉是磁吸环吸力小的一逼。还不到我上一个图拉斯壳吸力一半。
-后面又有两次带着这个壳在车载磁吸上充不了电。
-于是找同事借了个磁吸充电宝，裸机和带壳都吸上去对比了一下，手机壳的磁圈比手机磁圈下移了 1cm ！
-按照这个比较结果，我到网上看了一下支点壳，iphone promax 基本都是位置准确的。但是小只的 iphone pro 感觉 30%z 的支点壳磁圈都是偏的。真的是震碎我的三观了。
-现在在用 pdd 2.9 买的非支点壳，不知道带支点的壳该买哪个牌子了。几百块的图拉斯壳应该问题不大，但是价格也太夸张了。</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;4
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.v2ex.com/t/1254576#reply16"
-                        open
-                      >
-                        <summary class="article-expander__title">[宽带症候群] 关于“域名里带 speedtest 的话下载速度就会变快”的验证</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1254576#reply16">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>我正在进行所谓“域名里含 speedtest 关键词的话家宽下载就会变快”传言的测试，很好奇这是不是真的所以注册了一个名字带 speedtest 的域名（
-如果可以的话，烦请各位用国内宽带尝试以下 URL 的速度，全部都是在同一台 OVH 1Gbps 法国 GRA 机器上，无任何优化线路，BBR 启动，TCP V6 玄学调参
-希望各位能把自己的运营商，省份，带&amp;不带关键词的测试结果发在评论区，非常非常感谢！
-无 speedtest 关键词： https://test.arcaea.org/5gb.bin
-带 speedtest 关键词： https://speedtest.ci/5gb.bin
-带 speedtest.cn 关键词： https://speedtest.cn.speedtest.ci/5gb.bin
-带 speedtest.com 关键词： https://speedtest.com.speedtest.ci/5gb.bin</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;5
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.v2ex.com/t/1254574#reply2"
-                        open
-                      >
-                        <summary class="article-expander__title">[中转站] 一觉醒来中转站的余额怎么全没了</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1254574#reply2">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>非常抱歉地通知您：由于存储设备故障，Modelflare 的服务受到影响，您原有的账号、余额和 API Key 暂时无法使用。
-这是中转站数据库被攻击了吗，我的余额啊，不知道几时能恢复。有没有靠谱点的中转站。</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;4
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.v2ex.com/t/1254573#reply4"
-                        open
-                      >
-                        <summary class="article-expander__title">[分享创造] 做了一个复古像素风的无尽跑酷 Dino， Google Play 封闭测试招募 12 位测试者（也可互测）</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1254573#reply4">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>大家好，我做了一个复古像素风的无尽跑酷游戏 Dino ，现在在 Google Play 封闭测试阶段，需要至少 12 位测试者连续参与 14 天才能申请正式发布。
-游戏特点：
-触屏操作，也可选声音控制和头部动作控制（均在本地处理）
-多种恐龙皮肤、会变化的场景
-无广告、无内购、无需注册账号
-参与方式（需要 Google 账号并能访问 Google Play ）：
-加入 Google 群组： https://groups.google.com/g/dino-testers
-打开测试链接，点“成为测试人员”： https://play.google.com/apps/testing/com.homyit.studio.dino
-从 Google Play 安装，并保持安装 14 天（偶尔打开玩玩即可）
-也欢迎互测：你的应用需要测试者的话，评论里留下链接，我也会帮忙。有任何问题或建议都可以直接回复，谢谢！</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;4
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.v2ex.com/t/1254572#reply0"
-                        open
-                      >
-                        <summary class="article-expander__title">[推广] KKCE： 400+在线节点的网站测速平台，帮我提提意见</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1254572#reply0">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>KKCE(快快测)面向站长、运维人员和开发者提供网站测速工具与域名测速工具，支持 IPv4/IPv6 多节点云拨测，可通过网站测速检测、多地 Ping 与在线 Ping 测试、TCPing 检测、DNS 查询、DNS 污染检测、SSL 证书检测及 Whois 查询交叉排查网站访问与域名问题。节点和运营商的可用范围以当前检测页面为准。
-官网： https://www.kkce.com/
-QQ 群：591111150
-TG 群： https://t.me/china_kkce</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;4
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.v2ex.com/t/1254571#reply2"
-                        open
-                      >
-                        <summary class="article-expander__title">[分享创造] 做了一个逆向 Agent，专门解决无人值守和高难样本</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1254571#reply2">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>最近做了个有点不一样的逆向工程 Agent 。想解决的其实是个很实际的问题：逆向任务一复杂，AI 很容易跑偏，或者分析到一半就说自己搞定了。目前基于强化学习牵引所以目前支持 WEB 、PE 、ELF 、APK 、固件等方向，可以一边学习一边分析，也会把做过的方法和结果沉淀下来，后续任务能继续积累经验。项目还在迭代，欢迎对 AI 逆向感兴趣的朋友试试，也欢迎直接拿真实样本来交流和 star 。GitHub： https://github.com/amd2g2zz/kunglao-agent</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;4
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.v2ex.com/t/1254570#reply0"
-                        open
-                      >
-                        <summary class="article-expander__title">[分享创造] 为了更舒服的用 PA 搞了点小玩意</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1254570#reply0">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>让 AI 安全的管你要 token 或发给你 token （适合 Dot / Duet 这种原始的 PA ）
-http://github.com/imSingee/secure-input
-为 PA 增加 Webhook ，以 MCP Events 的方式通知 PA （适合 Dot ）
-http://github.com/ImSingee/mcp-webhook-events
-完全自用 vibe 产品，请让 AI 教你使用/帮你配置（没错，我也不会）</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;4
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.v2ex.com/t/1254568#reply5"
-                        open
-                      >
-                        <summary class="article-expander__title">[Claude] 大家做项目使用 Claude Code 还是 CoWork？</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1254568#reply5">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>昨天费了老大劲整了一个 20 刀的 Claude Pro 订阅，目前还没被封，想问一下各位大佬，大家做项目使用 cli 版本的 Claude Code 还是桌面版本的 CoWork 啊？</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;4
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.v2ex.com/t/1254566#reply0"
-                        open
-                      >
-                        <summary class="article-expander__title">[推广] 做了个「First Time Fancy Cafe」梗视频生成小站，传照片就能出同款，求拍砖</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1254566#reply0">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>最近 fancy cafe 这个梗挺火，我顺手做了个小工具：上传照片，自动生成同款梗视频。
-👉 firsttimefancycafe.com
-能做什么
-免费预览：先看效果，满意了再买。
-用 Google 登录，不用单独注册。
-单条视频 $9.99 ，支持当地货币结算（ Stripe ）。
-隐私方面
-上传的照片 24 小时内删除。
-生成的视频保留 30 天，只有本人能下载。
-技术栈（给感兴趣的 V 友）
-Cloudflare Workers + D1 + R2 + Queues 做后端，出片调用 kie 上的 Seedance ，生成前会先用视觉模型检查照片和关键帧，减少多腿、穿错衣服这种翻车帧。
-目前只有英文界面，是粉丝自制的非官方工具。刚上线，肯定有不少问题，欢迎大家试试、提意见，觉得哪里难用尽管喷 🙏</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;4
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.v2ex.com/t/1254565#reply0"
-                        open
-                      >
-                        <summary class="article-expander__title">[分享创造] 极客时间课程下载 cli</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1254565#reply0">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>极客时间课程下载（支持已购买和公开课程），可以直接 AI 做检索和问答，更好的利用起来购买的课程，项目已经开源，欢迎 star
-https://github.com/QinGeneral/geektime_cli</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;3
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.v2ex.com/t/1254564#reply0"
-                        open
-                      >
-                        <summary class="article-expander__title">[推广] 做了个两张照片生成 24K Magic 邮轮跳舞视频的小站</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.v2ex.com/t/1254564#reply0">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>最近刷到不少 24K Magic 邮轮跳舞的视频，就做了个小工具：上传自己和朋友的照片，两个人分别当跳舞主角和旁边搭戏的朋友，不用自己录动作、写提示词。
-生成的是 720p 竖屏视频。按次付费，不是订阅，目前一条 $9.9。
-网站：24kmagic-ai.com
-刚上线，想听听大家的意见：这个效果你会想拿自己和谁的照片试一下</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;4
                                   min&hairsp;)</span>
                             </span>
                           </div>
@@ -54504,74 +55784,6 @@ https://github.com/QinGeneral/geektime_cli</span>
                             <span class="media-object__text">
                               <span>submitted by    /u/TheQuantumZero  
  [link]   [comments]</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                </section>
-              </section>
-            </li>
-            <li class="card__section">
-              <section class="js-toggle-accordions-scope">
-                <h3 class="source-heading">
-                  <button
-                    class="source-heading__name"
-                    data-action="toggle-accordions"
-                    title="Click to toggle the source, Ctrl + click to toggle all."
-                  >少数派</button>
-                  <a class="source-heading__link" href="https://sspai.com">Open</a>
-                </h3>
-                <section class="articles-per-source">
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://sspai.com/post/117713"
-                        open
-                      >
-                        <summary class="article-expander__title">你不知道的客户端开发：AI 时代下的选型、原生与借力</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://sspai.com/post/117713">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://rssfile.sspai.com/2026/10/28/ad7ee23cef6c04906e3a9c7521816d13.png?imageMogr2/auto-orient/ignore-error/1" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>选型选得好只是锦上添花，最终还是要先把用户最真实的需求解决好。查看全文</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;3
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                </section>
-              </section>
-            </li>
-            <li class="card__section">
-              <section class="js-toggle-accordions-scope">
-                <h3 class="source-heading">
-                  <button
-                    class="source-heading__name"
-                    data-action="toggle-accordions"
-                    title="Click to toggle the source, Ctrl + click to toggle all."
-                  >iDaily · 每日环球视野</button>
-                  <a class="source-heading__link" href="https://idai.ly">Open</a>
-                </h3>
-                <section class="articles-per-source">
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="idaily-261085"
-                        open
-                      >
-                        <summary class="article-expander__title">国际空间站太空行走 - November 4, 2026</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://m.idai.ly/se/95e73g">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="http://pic.yupoo.com/fotomag/107997a7e8/5c0b29f7.jpg" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>美国宇航员 Anil Menon 在太空行走中自拍，国际空间站。10月29日，美国宇航员 Anil Menon 和加拿大宇航员 Joshua Kutryk 一同执行国际空间站2026年第8次太空行走任务，历时7小时11分钟，成功为空间站安装新一组太阳能电池阵列。这两名宇航员计划于11月5日再次执行太空行走以安装第8组亦是最后一组新太阳能电池阵列。国际空间站在本轮太阳能电池升级后的总发电量将从160千瓦提升至215千瓦。摄影师：NASA</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;1
-                                  min&hairsp;)</span>
                             </span>
                           </div>
                         </a>
@@ -59654,8 +60866,8 @@ Give it a spin
       </section>
 
     <footer>
-      <a class="footer-link" href="https://github.com/v2less/rssfeed/actions/runs/47206358423">
-        <time id="build-timestamp" datetime="2026-12-03T21:25:23.626Z">2026-12-03T21:25:23.626Z</time>
+      <a class="footer-link" href="https://github.com/v2less/rssfeed/actions/runs/47320858479">
+        <time id="build-timestamp" datetime="2026-12-04T10:58:43.782Z">2026-12-04T10:58:43.782Z</time>
       </a>
       <a class="footer-link" href="https://github.com/osmoscraft/osmosfeed">osmosfeed 1.15.1</a>
     </footer>
