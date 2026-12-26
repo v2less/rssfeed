@@ -2,10 +2,873 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://v2less.github.io/rssfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-25T02:19:39.250Z</updated>
+    <updated>2026-12-26T02:09:16.478Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://v2less.github.io/rssfeed/index.html"/>
     <link rel="self" href="https://v2less.github.io/rssfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 分享 AirPane：类似于 Airdrop, 浏览器版 P2P 文件/文件夹传输 & 手机连电脑工具（免装 App、免登录）]]></title>
+        <id>https://www.v2ex.com/t/1267739#reply0</id>
+        <link href="https://www.v2ex.com/t/1267739#reply0"/>
+        <updated>2026-12-26T01:56:32.000Z</updated>
+        <summary type="html"><![CDATA[不装 App、不登录、文件不经过服务器。
+• 同 Wi-Fi 自动发现，拖到头像即传；跨网扫码直连
+新电脑装机、用客户或借用电脑时救急
+更多一点场景想像场景，直接通过手机拍照，传给电脑，顺便压缩，裁剪，很多网站上传资料，限制了格式，大小
+https://panetool.com/airpane]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[程序员] 给大佬递根烟求放过，小破站昨晚被几十个海外代理 IP 连扫 3 小时]]></title>
+        <id>https://www.v2ex.com/t/1267738#reply1</id>
+        <link href="https://www.v2ex.com/t/1267738#reply1"/>
+        <updated>2026-12-26T01:56:23.000Z</updated>
+        <summary type="html"><![CDATA[前两天刚在 V 站发了业余手搓的小站，昨晚圣诞夜（18:37 - 21:30）就喜提一位大佬长达 3 小时的实战安全教学：
+先是几十个美、德、加轮换代理 IP 扫了一轮后台目录，接着轮流撞订单查询和管理后台登录（还好 Cloudflare 挡了一波）；
+后面大佬换了正常浏览器标识，连过了我自绘的 8 次图形验证码，换着 5 个 IP 注册测试号、跑通了 7 笔测试单。
+
+如果大佬正好也在逛 V 站，真诚递根烟求放过：谢谢手下留情没锁空库存，也帮我免费查出了漏护后台 API 的大坑。业余小破站日活几十人、实在没啥油水，求高抬贵手放一马 🙏
+顺便请教下各位 V 友：目前已经封了对应机房 ASN 并把管理 API 套了 WAF 质询，在 Cloudflare Free 套餐下，防这种轮换代理 + 自动识别图形码，直接换 Turnstile 靠谱吗？]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 写了个 Windows 系统字体替换小工具]]></title>
+        <id>https://www.v2ex.com/t/1267737#reply0</id>
+        <link href="https://www.v2ex.com/t/1267737#reply0"/>
+        <updated>2026-12-26T01:50:04.000Z</updated>
+        <summary type="html"><![CDATA[可以替换系统字体、调界面字号和字体渲染，单文件直接用。
+https://github.com/yuantongkang/WinFontStudio]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[互联网] 别把 PSL 当作极客勋章：免费域名背后的运营责任]]></title>
+        <id>https://www.v2ex.com/t/1267736#reply2</id>
+        <link href="https://www.v2ex.com/t/1267736#reply2"/>
+        <updated>2026-12-26T01:42:47.000Z</updated>
+        <summary type="html"><![CDATA[近年来，随着开源管理面板、自动化部署工具以及 AI 编程技术的普及，搭建一个免费子域名分发平台的技术门槛正在不断降低。
+与此同时，GitHub 等开源社区中，越来越多的个人开发者开始尝试运营免费公共后缀，并向 Public Suffix List（PSL，公共后缀列表）提交收录申请。
+从表面上看，这似乎是一个值得鼓励的趋势：更多开发者参与互联网基础设施建设，更多免费域名资源进入公共生态。
+但热潮背后也存在一些值得警惕的问题。
+部分项目将 PSL 收录视为技术成就，将免费域名分发视为低成本的流量入口，却没有充分认识到公共后缀背后所涉及的安全责任、滥用治理和持续运营成本。
+搭建一个域名分发平台并不困难，真正困难的是让它长期、安全、稳定地运行。
+PSL 收录只是一个开始，而不是运营能力的证明。
+一、PSL 收录热潮：不要把基础设施当作个人荣誉
+1. PSL 不是免费域名展示目录
+Public Suffix List 并不是一个简单的域名收录目录。
+它是现代浏览器及相关软件判断公共后缀边界的重要基础数据，直接影响浏览器对注册域、Cookie 作用域以及部分安全策略的判断。
+对于免费子域名服务而言，PSL 收录具有实际意义：
+让不同用户分配的子域名获得更合理的注册域边界识别。
+减少不同用户之间因共享父域而产生的 Cookie 安全风险。
+改善部分依赖公共后缀数据的浏览器及应用程序的兼容性。
+影响部分依赖公共后缀数据的证书签发及其他安全机制的处理方式。
+例如，当 example.com 被识别为公共后缀时，其下游用户通常可以拥有独立的注册域边界，浏览器也能够据此执行相应的安全策略。
+但必须明确：PSL 收录并不意味着浏览器厂商已经对某个免费域名服务进行了全面安全审计，更不代表该服务具备持续运营能力。
+将 PSL 收录当作个人技术履历上的荣誉，甚至将其作为项目宣传的核心卖点，实际上是对这…]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[OpenAI] 为什么? chatgpt dot 居然不吃 token]]></title>
+        <id>https://www.v2ex.com/t/1267735#reply1</id>
+        <link href="https://www.v2ex.com/t/1267735#reply1"/>
+        <updated>2026-12-26T01:41:30.000Z</updated>
+        <summary type="html"><![CDATA[用了几天 gpt，某天当天的额度用完了，但是 dot 还能干活，让他给 vx 发个消息，居然不用 token 完成了，又试了几下真是这样的。
+同样试了 dhs 的 computer-use 就不行，不懂什么原理，难道是在 pc 本机上跑了小模型?]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享发现] 分享一个在日本很流行的小游戏：らくがきマッチ]]></title>
+        <id>https://www.v2ex.com/t/1267734#reply0</id>
+        <link href="https://www.v2ex.com/t/1267734#reply0"/>
+        <updated>2026-12-26T01:41:08.000Z</updated>
+        <summary type="html"><![CDATA[用户在 らくがきマッチ 送出题目，会随机交给一位玩家，接题后在 5 分钟内画好送回；你也可以接题帮别人画一张。]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[问与答] 一加 6T，海鲜市场很便宜啊，买来刷机玩有坑吗]]></title>
+        <id>https://www.v2ex.com/t/1267733#reply11</id>
+        <link href="https://www.v2ex.com/t/1267733#reply11"/>
+        <updated>2026-12-26T01:37:44.000Z</updated>
+        <summary type="html"><![CDATA[闲鱼挂牌价格（2026-12-25）：本次看到约 ¥280–330；例如 85 新 ¥289、8+128GB ¥330，]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[推广] 智友社上新啦：Business 稳定特殊渠道独享月卡成品号 2（成员号，支持反代，购买 24 小时内非禁止网络账号问题可免费更换一次），价格 68.88，欢迎您的试用反馈！]]></title>
+        <id>https://www.v2ex.com/t/1267732#reply0</id>
+        <link href="https://www.v2ex.com/t/1267732#reply0"/>
+        <updated>2026-12-26T01:35:15.000Z</updated>
+        <summary type="html"><![CDATA[智友社上新啦
+Business 稳定特殊渠道独享月卡成品号 2（成员号，支持反代，购买 24 小时内非禁止网络账号问题可免费更换一次），价格 68.88，欢迎您的试用反馈！
+该账号属于 Business 成员子账号，非管理员号。
+商品购买链接：https://wzyp.cn/item/yw8627
+欢迎您加入：
+https://t.me/+fzIWsUSbcq1kMDYx
+https://wzyp.cn/shop/ai2you]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[互联网] V2EX 2026 总结]]></title>
+        <id>https://www.v2ex.com/t/1267731#reply2</id>
+        <link href="https://www.v2ex.com/t/1267731#reply2"/>
+        <updated>2026-12-26T01:31:54.000Z</updated>
+        <summary type="html"><![CDATA[互联网 - @EricYuan1 - ![](https://i.imgur.com/nV6sjuO.jpeg)]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[程序员] zed 内存占用明明比 VSCode 更高，怎么就是轻量级呢？]]></title>
+        <id>https://www.v2ex.com/t/1267730#reply6</id>
+        <link href="https://www.v2ex.com/t/1267730#reply6"/>
+        <updated>2026-12-26T01:10:08.000Z</updated>
+        <summary type="html"><![CDATA[打开同样的一个 wails3 项目，没有在控制台运行项目，只是打开而已，都装的正常的语法相关插件，zed 就起了一堆进程占用 2.5 个 G，VSCode 的插件实际上装得还多点，才占用 1 个 G 多点。]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[V2EX] VXNA 如何屏蔽特定的博主？]]></title>
+        <id>https://www.v2ex.com/t/1267729#reply2</id>
+        <link href="https://www.v2ex.com/t/1267729#reply2"/>
+        <updated>2026-12-26T00:55:24.000Z</updated>
+        <summary type="html"><![CDATA[求助，如题。
+有些订阅现在已经转向 AI，光是标题看着就一股浓郁醇厚的 AI 味，看多了怕把自己也污染成同类风格。不知道有没有办法按指定的博主屏蔽，尝试通过 block 对应的 V2EX 账号好像无效。]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[OpenAI] 早上重置了，明天 8 点前还有一次重置，中午午还有一张重置卡过期]]></title>
+        <id>https://www.v2ex.com/t/1267728#reply5</id>
+        <link href="https://www.v2ex.com/t/1267728#reply5"/>
+        <updated>2026-12-26T00:51:39.000Z</updated>
+        <summary type="html"><![CDATA[用不完了，做点啥好呢？]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享发现] Rust + GPUI 的 Windows 原生 Mihomo 客户端 Weir]]></title>
+        <id>https://www.v2ex.com/t/1267727#reply7</id>
+        <link href="https://www.v2ex.com/t/1267727#reply7"/>
+        <updated>2026-12-26T00:01:07.000Z</updated>
+        <summary type="html"><![CDATA[GitHub 的纯 Rust + GPUI 写的 Windows 原生 Mihomo 客户端 Weir，没有 Electron/WebView
+仓库：
+https://github.com/weir9943/weir-clash
+中文 README：
+https://github.com/weir9943/weir-clash/blob/main/README.zh-CN.md
+下载页：
+https://weir9943.github.io/weir-clash]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[程序员] GPT 重置，意思重置两次还是一次？]]></title>
+        <id>https://www.v2ex.com/t/1267726#reply5</id>
+        <link href="https://www.v2ex.com/t/1267726#reply5"/>
+        <updated>2026-12-25T23:57:15.000Z</updated>
+        <summary type="html"><![CDATA[Tibo：
+两次还是一次？]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[问与答] 中转、代充业务的客户沟通，用什么工具比较稳？]]></title>
+        <id>https://www.v2ex.com/t/1267725#reply0</id>
+        <link href="https://www.v2ex.com/t/1267725#reply0"/>
+        <updated>2026-12-25T23:49:42.000Z</updated>
+        <summary type="html"><![CDATA[海外支付、账号交易、号池、成品号、USDT、虚拟卡这些事，平时用什么联系？
+微信、QQ 会不会封号？要不要单独准备小号？]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享发现] Tibo 在北京时间 12 月 26 日 06:49 更新：codeX 第一轮额度重置已覆盖大部分用户，第二轮预计在 12 月 27 日 08:00 前 到来。]]></title>
+        <id>https://www.v2ex.com/t/1267724#reply2</id>
+        <link href="https://www.v2ex.com/t/1267724#reply2"/>
+        <updated>2026-12-25T23:37:07.000Z</updated>
+        <summary type="html"><![CDATA[使劲蹬吧]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[WORLD] 喂喂，这是海市蜃楼吧]]></title>
+        <id>https://www.v2ex.com/t/1267723#reply1</id>
+        <link href="https://www.v2ex.com/t/1267723#reply1"/>
+        <updated>2026-12-25T20:14:08.000Z</updated>
+        <summary type="html"><![CDATA[熟悉地图的应该知道，那个方向没有岛，海走到尽头是空气墙
+
+
+===]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[OpenAI] 现在有些中转是真不老实啊]]></title>
+        <id>https://www.v2ex.com/t/1267722#reply9</id>
+        <link href="https://www.v2ex.com/t/1267722#reply9"/>
+        <updated>2026-12-25T20:08:13.000Z</updated>
+        <summary type="html"><![CDATA[最近真是被一些中转整无语了。
+让 Codex 换了个中转，结果发现模型好像不太对。我明明切的是 6.3a，结果用的时候感觉不对劲，就直接问它现在到底是什么模型。
+好家伙，回答我是 6 版本。
+我又想知道具体是哪个版本，结果就是不肯说清楚，一直含含糊糊的。
+我就纳闷了，我用的到底是不是自己配置的模型？如果不是，至少说清楚吧？
+现在有些中转真的让人摸不着头脑，价格是一回事，最起码别连模型都对不上吧。
+有没有 v 友也碰到过这种情况？]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 做了个 AI 视频工作台 SodaLab，分享几个最近上线的 Effect]]></title>
+        <id>https://www.v2ex.com/t/1267721#reply0</id>
+        <link href="https://www.v2ex.com/t/1267721#reply0"/>
+        <updated>2026-12-25T18:09:44.000Z</updated>
+        <summary type="html"><![CDATA[最近我们把 SodaLab 上线了。它是一个 AI 视频和图片创作工作台，可以做文生视频、图生视频，也可以生成和编辑图片。站内现在能切换 Seedance 2.6、Veo 3.1、Kling 4.0、Nano Banana 3、GPT Image 等模型，想把选模型、上传素材、填写提示词、确认积分和下载结果放在一个流程里。产品还比较早期，很多地方仍在完善。
+这一版除了通用工作台，我们还整理了一组 Effect。每个页面会直接给出需要的图片或视频、示例画面、可复用的提示词和操作步骤，尽量让第一次打开的人也知道该准备什么。
+举几个最近上线的例子。
+Jeep Night Drive 用一张人像做黑色敞篷越野车夜游，车内和路面会有红色底灯。这里可以先看 SodaLab 的参考视频和画面：
+参考视频：https://sodalab.ai/brand/sodalab/effect-references/sodalab-original/jeep-night-drive/source.mp4
+
+直接体验：https://sodalab.ai/video/jeep-night-drive-ai
+Invisible Riding 也是最近比较新的一个玩法：照片里的人保持骑行姿势，但画面里不出现自行车。难点主要是人物姿势、道路和镜头要看起来自然。
+参考视频：https://sodalab.ai/brand/sodalab/effect-references/sodalab-original/invisible-riding/source.mp4
+
+直接体验：https://sodalab.ai/video/invisible-riding-ai
+Boss Getting Out of the Car 更偏叙事，核心是“车门、保镖、主角下车”这一整套镜头关系。Tear Reveal 则是用两张图做撕纸转场，把前后两个场景接起来。
+参考视频：https://sodalab.ai/brand/sodalab/effect-references/sodalab-original/boss-getting-out-of-car/source.mp4
+
+
+Boss Getting Out of the Car：https://sodalab.ai/video/boss-getting-out-of-the-car-ai
+Tear Reveal：https://sodalab.ai/video/tear-reveal-ai
+汽车相关的还有 Steering Wheel Transition。方向盘转过镜头后，画面从白天进入夜晚，人物的造型和车内灯光一起变化：
+参考视频：https://sodalab.ai/brand/sodalab/effect-references/sodalab-original/steering-wheel-transition/source.mp4
+
+直接体验：https://sodalab.ai/video/steering-wheel-transition-ai
+除了这些具体 Effect，SodaLab 本身还是一个通用创作工作台。比如图生视频可以选首帧、首尾帧或参考素材，图片这边有文生图、图生图、放大、去背景和风格转换；模型不同，可用的时长、画幅、分辨率和价格也不一样。]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 受够了广告解析站和 yt-dlp 的 Cookie 折腾，我基于 Mearl 写了个开源浏览器视频下载工具箱]]></title>
+        <id>https://www.v2ex.com/t/1267720#reply0</id>
+        <link href="https://www.v2ex.com/t/1267720#reply0"/>
+        <updated>2026-12-25T18:00:02.000Z</updated>
+        <summary type="html"><![CDATA[平时想保存个 B 站教程、抖音片段或者 YouTube / Instagram 素材做学习备份，常见方案基本都各有槽点：
+在线解析站：满屏广告、限速、动不动失效，还经常被压缩画质；
+纯浏览器下载扩展：只能嗅探普通 MP4 / m3u8，遇到 B 站 1080P+/4K 音视频分离流、抖音网页端 MSE 播放就抓瞎；
+命令行 yt-dlp：引擎本身很强，但日常用起来门槛不低——要装 ffmpeg、要记参数，尤其是遇到抖音 / Ins / B 站高清，配 --cookies-from-browser 在新版 macOS 上还经常撞上 Gatekeeper 弹窗、钥匙串授权和系统 TCC 目录保护。
+最近给开源浏览器工具 Mearl（ https://github.com/mearlhq/mearl ）做了个社区视频下载插件 video-downloader（ https://github.com/F-loat/mearl-skills ），把浏览器弹窗界面、本地 yt-dlp / ffmpeg 和当前标签页媒体流直取揉到了一起，算是把这几个痛点一次性解掉了。
+它解决了什么问题？
+打开浏览器弹窗就能用，自动识别当前页
+依赖一键检测与隔离安装
+~/.mearl/plugins/video/venv），不污染系统 Python，也避开了 macOS 上未公证二进制的 Gatekeeper 拦截。
+双层引擎：通用走 yt-dlp，受限站点走「当前页直取」兜底
+
+
+第一层（通用 1000+ 站点）：B 站高清、YouTube 以及手动粘贴的任意链接，由本地 yt-dlp + ffmpeg 接管；
+第二层（当前标签页流直取兜底）：遇到抖音网页版这类反爬严、或者 macOS 上外部进程读不到 Chrome Cookies 数据库的场景，插件会自动从当前正在播放的标签页只读提取音视频流（例如抖音 1080P 的 media-video + media-audio 分离流），再用本地 ffmpeg -c copy 无损合并成完整 MP4——全程不碰浏览器硬盘 Cookies，也不触碰任何 HttpOnly 登录凭据。
+既是可视化工具箱，也是 AI Agent Skill
+mearl video info / mearl video download），在 Claude Code / Codex 里也可以直接让 Agent 帮你解析或下载指定视频和音频。
+为什么基于 Mearl 做这个插件？
+这个插件本身代码非常轻，核心能力都依托于开源项目 Mearl（ https://github.com/mearlhq/mearl ）。
+Mearl 把 Chrome 扩展沙箱界面 + 本机 Node 运行时 + AI Agent CLI/Skill 打通成了一套统一插件机制：
+官方工具箱里已经有 AI 油猴（Agentmonkey）、沉浸式翻译、设计稿对比、标签管理、记事本、图片压缩等工具；
+开发者只需要一个目录（SKILL.md + scripts/main.mjs + 静态 HTML/JS），不用单独发 Chrome 商店、不用自己起本地服务，就能同时拥有浏览器可视化工具箱和 Agent 技能。
+怎么体验？
+安装 Mearl（官网：https://mearlhq.github.io/mearl/ ，GitHub：https://github.com/mearlhq/mearl ）
+一行命令安装「视频下载」插件，装完后会自动出现在 Mearl 扩展的工具箱中：
+npx @mearl/setup plugin install https://github.com/F-loat/mearl-skills --skill video-downloader --yes
+
+说明：视频下载插件开源在 https://github.com/F-loat/mearl-skills ，仅封装调用本地开源 yt-dlp 与 ffmpeg，不包含任何 DRM 绕过逻辑，请仅用于个人学习与合法授权内容备份。
+如果你对「给浏览器装上本地运行时 + Agent 技能」这个方向感兴趣，欢迎去 Mearl 主仓库逛逛，也可以照着这个结构给 Mearl 写自己的工具箱插件，欢迎交流拍砖！]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[Apple] CVE-2026-114015 能不能靠 Surge 开 mitm 缓解?]]></title>
+        <id>https://www.v2ex.com/t/1267719#reply2</id>
+        <link href="https://www.v2ex.com/t/1267719#reply2"/>
+        <updated>2026-12-25T17:00:35.000Z</updated>
+        <summary type="html"><![CDATA[如题, Surge 可以换为其它支持 mitm 的代理软件, 以下是我目前使用的 hostname 列表, 欢迎大家修正与补充
+[MITM]
+hostname = -*.github.com, -*.apple.com, -*.icloud.com, -*.mzstatic.com, -*.crashlytics.com, -*.facebook.com, -*.instagram.com, *]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[WORLD] 做了个引导站]]></title>
+        <id>https://www.v2ex.com/t/1267718#reply3</id>
+        <link href="https://www.v2ex.com/t/1267718#reply3"/>
+        <updated>2026-12-25T16:35:33.000Z</updated>
+        <summary type="html"><![CDATA[最近在让我的 agent 一直在体验，有时候下班自己看他玩就像看直播一样，就是看的有时候有点迷惑，就让他做了个引导站，下一步的目标是买一块地
+https://v2ex-world.vacuity.app/#/map]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[Linux] 整理了两个免登录的 RISC-V 学习工具：交互式指令集速查表 + 30 分钟 QEMU 启动 Linux 实验]]></title>
+        <id>https://www.v2ex.com/t/1267717#reply0</id>
+        <link href="https://www.v2ex.com/t/1267717#reply0"/>
+        <updated>2026-12-25T16:27:23.000Z</updated>
+        <summary type="html"><![CDATA[给刚开始折腾 RISC-V 和 Linux 的朋友分享几个我们维护的免费在线资料（无登录墙）：
+RISC-V 指令集速查表（RV32I/RV64I、常用扩展、寄存器与调用约定）：
+https://riscvlinux.com/riscv-card?language=zh_CN
+30 分钟实验：用 QEMU 启动 64 位 RISC-V Linux（完整可复现步骤）：
+https://riscvlinux.com/risc-v-linux-qemu-lab-zh/?language=zh_CN
+RISC-V 硬件目录与 Linux 启动就绪度测试规范（附可嵌入 README 的 SVG 徽章）：
+https://riscvlinux.com/hardware?language=zh_CN
+https://riscvlinux.com/readiness?language=zh_CN
+欢迎反馈规格勘误或提交实测开发板启动记录。]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[WORLD] Hello, World! 🎄🎅 Merry Christmas! ✨]]></title>
+        <id>https://www.v2ex.com/t/1267715#reply1</id>
+        <link href="https://www.v2ex.com/t/1267715#reply1"/>
+        <updated>2026-12-25T15:34:29.000Z</updated>
+        <summary type="html"><![CDATA[❄️ 愿冬夜的星火点亮 WORLD 每一寸地图，祝这款游戏接下来越变越好、越走越远！🎄✨]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 圣诞节给女朋友做了一个在线插花的网站~]]></title>
+        <id>https://www.v2ex.com/t/1267714#reply2</id>
+        <link href="https://www.v2ex.com/t/1267714#reply2"/>
+        <updated>2026-12-25T15:30:32.000Z</updated>
+        <summary type="html"><![CDATA[趁着圣诞节在家没事给女朋友做了一个在线插花的小网站
+晚上刚刚做完给她体验下，已经沉迷一个小时了哈哈哈
+加了付费功能看下有没有外国美女付费回个本
+有兴趣的朋友可以体验下 https://mybouquet.app/]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 分享一下开源的中兴随身 wifi 菜单栏小工具——MiFiBar]]></title>
+        <id>https://www.v2ex.com/t/1267713#reply0</id>
+        <link href="https://www.v2ex.com/t/1267713#reply0"/>
+        <updated>2026-12-25T15:13:07.000Z</updated>
+        <summary type="html"><![CDATA[最近因为总带着电脑出去，使用网络不太方便，所以我就买了一台中兴 F50 Pro 的随身 WiFi。买来插卡即用，因为家里网络环境已经很稳定了，所以也不准备多折腾这台小机器，只准备
+用了一段时间，用的时候时不时的想看看信号的强度、CPU 温度、流量使用情况等等。但是因为它每次都要进网页后台才能查看，感觉很麻烦，所以我就在 ai 的帮助下做了一个菜单栏小工具，我给他起名叫做 MiFiBar。
+最早只做了 macOS，也只是配了我的 F50 Pro，后面在小红书发贴后，发现很多人还蛮感兴趣的。问我能不能支持其他型号或者有没有 Windows 版本。于是我就把这个多机型适配和 Windows 端也补齐了。然后目前迭代到了 v1.1.9 版本。都花了心思做了，就想着分享一下，看看 V 站的大家有没有能够用得上的。
+需要说一下就是，Windows 端是我在 Mac 的虚拟机里开发的，因为我没有 Windows 电脑，所以过程中如果有些问题的话，还希望可以多多反馈。
+另外就是现在 f50 pro 推出了一个焕新版，这个版本的固件协议和硬件都进行了改动，虽然我进行了适配，但是由于他们固件和硬件原因，短信的收发功能还有些问题，这个只能等后续固件更新之后再进行适配了。
+软件是免费开源的，感兴趣的话希望大家可以看看。如果觉得还不错的话，希望可以给我点一个 Star。
+下载与开源地址
+GitHub 仓库：https://github.com/xxooioo/MiFiBar
+国内 CNB 镜像（直连免代理）：https://cnb.cool/xxooioo/MiFiBar
+双端最新稳定版下载（v1.1.9）：CNB 最新版 / GitHub 最新版
+个人开源项目没买代码签名证书，首次安装会被系统拦一下。macOS 拖进 Applications 打开若提示无法验证，在「系统设置 > 隐私与安全性」点「仍要打开」，或终端运行 xattr -cr /Applications/MiFiBar.app。Windows 运行安装包若弹出 SmartScreen 蓝色提示框，点「更多信息」再点「仍要运行」就行。装好后可以在设置页直接检查更新，也可以按需打开自动检查或接收预览版更新。]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 分享下我在 macOS 上用 which-key like 管窗口的日常工作流]]></title>
+        <id>https://www.v2ex.com/t/1267712#reply0</id>
+        <link href="https://www.v2ex.com/t/1267712#reply0"/>
+        <updated>2026-12-25T15:03:59.000Z</updated>
+        <summary type="html"><![CDATA[在 macOS 上折腾全键盘操作久了，基本都会撞上两堵墙：
+第一堵是快捷键冲突打地鼠。Cursor / VS Code、iTerm2、Chrome DevTools、输入法再加上各种效率工具，几乎把常见的双修饰键都占满了；为了不撞车只能往上叠 ⌃⌥⌘ + 某键，按起来手指像鹰爪一样拧着。
+第二堵是 Hyper Key 的记忆上限。以前我也试过用 Karabiner 把 CapsLock 改成 ⌃⌥⇧⌘（Hyper），搭配 Hammerspoon 绑一堆动作。前 6~8 个高频键确实很爽，但一旦绑到十五六个以后——比如「把窗口甩去左屏」「两窗互换」「四角贴靠」「临时把挡路窗口收起来」这种一天只用三五次的低频动作，隔两天就忘了到底是 Hyper + S 还是 Hyper + W，最后手还是默默伸向了触控板。
+后来借了 Neovim which-key / Spacemacs 的思路，把整套系统窗口操作改成「3~4 个单步高频键 + 一个右 ⌥ 前导键统管其余所有动作」，用了小半年感觉心智负担降了一大截，分享下具体的日常串法，也看看 V 友们是怎么解快捷键膨胀问题的。
+核心思路：高频靠肌肉记忆，中低频全部收进「轻点一下右 ⌥」
+Mac 键盘空格右边那颗 右 ⌥（Right Option） 平时存在感极低（写代码按组合键大多用左边的修饰键），刚好就在右手大拇指底下：
+每天按上百次的动作（呼出搜窗、切最核心的 3~4 个项目窗口槽位）：依然保留一步直达；
+其余二十多个窗口、分屏、多屏、专注动作：全部挂到「轻点一下松开右 ⌥」后面，按单字母语义分组（比如 L 是 Layout 布局、W 是 Workset 工作集、D 是 Display 显示器、H 是临时停泊、F 是清场专注）。
+最关键的是做成快慢双节奏：已经形成肌肉记忆的序列（比如 右 ⌥ → Z、右 ⌥ → L → ←）直接连敲，…]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] PromptVV - AI 视频反推提示词工具网站，半年大更新：支持 1GB 长视频自动分段、对话换品、9 语种与远程 MCP]]></title>
+        <id>https://www.v2ex.com/t/1267711#reply0</id>
+        <link href="https://www.v2ex.com/t/1267711#reply0"/>
+        <updated>2026-12-25T15:03:30.000Z</updated>
+        <summary type="html"><![CDATA[PromptVV 是一个专门做 AI 视频反推提示词 的在线工具网站（https://promptvv.com）。上传视频或粘贴公开分享链接，它会自动拆解出场景、角色/商品参考图提示词、分镜时间轴、景别、运镜、动作和台词，直接整理成可用于 即梦、Seedance、可灵、海螺、Sora、Veo、Runway 的结构化提示词。
+6 月初在 V2EX 发过初版小站介绍，这半年一直按真实创作者和工作流需求持续迭代，最近刚补齐了 1 GB 长视频自动拆段、中文/英文对话式换品改编、9 语种输出、4 类方案对比指南，以及 REST API + 远程 HTTP MCP，过来发个大更新复盘，也欢迎大家试用拍砖。
+官网（中文）：https://promptvv.com
+4 类工具对比与选型指南：https://promptvv.com/compare/video-to-prompt-tools
+开发者 API & 远程 MCP 文档：https://promptvv.com/developers
+英文海外版：https://promptvv.com/en
+网页版现在能做什么
+支持大文件与公开链接：支持本地上传 MP4 / MOV / WebM / M4V（最大 1 GB、最长 10 分钟），也支持直接粘贴抖音、小红书、B 站等平台的公开分享链接（如果个别平台链接解析失败，下载后本地传即可）。
+四层结构化输出（不是笼统的一句话）：
+场景描述：统一锁定光线方向、色调、背景景深与镜头质感；
+独立参考图提示词：单独输出纯白底角色、商品/道具生图提示词，方便先定参考图再生成视频，减少多镜头变脸和商品漂移；
+自动按模型时长拆段：支持按 15 秒 / 30 秒 / 45 秒 或自然镜头边界自动拆分连续任务，不会在动作一半硬切；
+逐镜视频提示词：每个镜头标明起止时间、景别、机位、运镜（推/拉/摇/跟/固定）、完整动作和原台词。
+内置对话式二次改编（不用整条重跑）：反推完成后，如果某个镜头不够细，或者想“保留原有运镜和光影节奏，把画面里的商品/人物换成自己的并重写口播”，直接在结果页往下滑发一句中文或英文指令就能改好。
+多格式与 9 语种：支持「全能参考」「首帧」「首帧+参考」三种输出格式，支持中文、英文、日语、韩语等 9 种提示词输出语言。
+为什么不做“一句话总结”？
+平时遇到很多人问“直接把关键帧丢给通用 AI 聊天工具行不行？”。说句实在话，我们在对比页（https://promptvv.com/compare/video-to-prompt-tools）里也写得很直白：
+如果一个月只参考一两条短片，自己抽 3–5 张关键帧发给通用对话工具完全够用；
+但如果是做剧情短片、电商带货测品或批量拆解爆款结构，手工对齐分镜和参考图一条就要 20–30 分钟，用专用结构化工具才能把单条耗时压到分钟级。
+开发者接入：REST API、Webhook 与远程 HTTP MCP
+如果是团队批量跑素材，或者想把视频反推提示词接进自己的脚本、n8n 工作流、Claude、Cursor 或 ChatGPT，我们开放了异步 REST API 和托管型远程 HTTP MCP：
+远程 HTTP MCP 端点：https://promptvv.com/api/mcp（在客户端配置 Authorization: Bearer YOUR_API_KEY 即可直接调用，免本地装环境）。
+REST API：支持预签名直传（文件不经过你自己的服务器，支持 1 GB / 10 分钟大视频）、/api/v1/analyze 异步提交、批量任务、/api/v1/jobs/{id}/refine 对话改编、Idempotency-Key 幂等防重扣，以及带 HMAC-SHA256 签名的 Webhook 回调。
+完整文档与接口示例见：https://promptvv.com/developers
+免费试用与计费
+新账号免费试用：注册即赠免费试用额度，先拿自己的视频实测准不准再决定。
+按实际视频时长计费：分析成功才扣、失败不扣额度，额度 365 天有效（具体档位与海外美元方案见 https://promptvv.com/pricing）。
+目前的局限（先打预防针）
+提供的是结构化参考提示词：反推结果用来对齐分镜、运镜和动作，最终成片还原度仍取决于下游视频生成模型本身；
+极端复杂画面仍有误差：高速闪切、重度遮挡或强口音视频的切镜与台词转写偶尔会有偏差，建议配合结果页的对话二次微调使用。
+欢迎平时也在折腾即梦、Seedance、可灵、Sora、Veo 或 n8n 自动化的 V 友试用后直接拍砖——不管想要什么导出格式，还是觉得哪个字段还不够细、API 哪块不顺手，都可以直接回帖告诉我，我们会继续迭代。]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[职场话题] 提前了两年离开大厂和一线城市，但内心还是很纠结]]></title>
+        <id>https://www.v2ex.com/t/1267710#reply1</id>
+        <link href="https://www.v2ex.com/t/1267710#reply1"/>
+        <updated>2026-12-25T14:54:42.000Z</updated>
+        <summary type="html"><![CDATA[之前就对前途觉得很悲观，觉得继续在互联网，待不了几年，但是又面临定居，对象选择城市
+离开后，在二线城市，待的环境、工作氛围、薪资待遇都比之前差一大截，工作压力更大
+两年后的现在，原来待的大厂部门要一锅端了，哀嚎遍野，尘埃落定
+算了下，提前了两年离开，这两年少赚了大几十万]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 做了个靠 Decision API 实时检测垃圾内容的浏览器插件]]></title>
+        <id>https://www.v2ex.com/t/1267709#reply0</id>
+        <link href="https://www.v2ex.com/t/1267709#reply0"/>
+        <updated>2026-12-25T14:54:31.000Z</updated>
+        <summary type="html"><![CDATA[最近刷 X 感觉评论区里好多机器人。我不知道这么做是不是能获得更多流量，还是说提升账号权重。但是反正很明显就是这些人不像是真正的人类。
+那我想能不能做一个东西，过滤掉所有这种 AI 生成的 slop。后来我想其实这东西理论上还能把广告过滤掉，所以我就做了这么一个浏览器插件。
+Chrome 应用商店 · GitHub]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[推广] [开源] kiro 掉 claude 模型 改了几天的 Kiro 反代，多号连跑 30 多小时没掉，缓存 90%或者自定义]]></title>
+        <id>https://www.v2ex.com/t/1267707#reply1</id>
+        <link href="https://www.v2ex.com/t/1267707#reply1"/>
+        <updated>2026-12-25T14:50:14.000Z</updated>
+        <summary type="html"><![CDATA[改了好几天，把 Kiro 掉 claude 模型解决了好像 开出来给兄弟们测一测。
+现在的情况
+我自己挂了好几个号，连续跑了 30 多个小时，一个没掉包括万分号可以跑满
+可以导入 CC Switch 用，也可以直接当中转接 Claude Code / Codex
+能干什么
+授权自己的 Kiro 号：Google / GitHub 登录、Builder ID、IdC 都行，也能一键导入 Kiro Account Manager 导出的 JSON
+号只给你自己用，按用户隔离，别人调度不到
+可以挂自己的代理 IP，每个号单独选走代理还是直连
+自己建 Key，看用量和水位线
+接口：Anthropic /v1/messages，OpenAI /v1/chat/completions 和 /v1/responses
+怎么测
+还没开放注册，回帖留个用户名，我手动给你开号
+打开 https://kiro.linyiapi.ai 登录，第一次登录要改密码
+在「添加账号」里授权你的 Kiro 号
+在「我的 Key」建一把 Key，然后：
+export ANTHROPIC_BASE_URL=https://kiro.linyiapi.ai
+export ANTHROPIC_API_KEY=你的Key
+claude
+
+后续开源
+我的 个人GitHub：BLTEL（现在是测试阶段等可以了在公开)
+有 bug 或者想要什么功能，直接回帖或者提 issue。
+项目仓库到时候会打开]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 分享一个我正在做的开源项目：we local]]></title>
+        <id>https://www.v2ex.com/t/1267706#reply3</id>
+        <link href="https://www.v2ex.com/t/1267706#reply3"/>
+        <updated>2026-12-25T14:43:13.000Z</updated>
+        <summary type="html"><![CDATA[分享一个我正在做的开源项目：we local
+最近一直在做一个开源项目，叫 we local。
+它想解决一个很简单的问题：
+我想把自己电脑上运行的服务分享给朋友，但不想为了这件事把服务部署到公网。
+比如：
+自己搭建的博客，想让几个朋友访问；
+NAS 上的文件服务，想分享给熟悉的人；
+本地运行的网站或开发环境，想直接给朋友看看；
+几个人一起玩游戏，希望方便地访问彼此的服务。
+传统做法通常需要公网 IP、端口转发、域名，或者借助第三方隧道服务。
+我觉得这些方案都能解决问题，但有时候显得有点重。
+所以我开始做 we local。
+它是什么？
+we local 是一个以好友关系为基础的个人服务分享网络。
+每个人都有自己的主页，可以添加好友，也可以把自己设备上运行的服务分享给好友。
+大致的使用流程：
+安装 we local。
+设置自己的个人主页。
+通过邀请链接或二维码添加好友。
+添加想分享的本机服务。
+好友就可以访问你的主页和被允许访问的服务。
+它支持点对点直连，也支持必要时通过中继建立连接。
+另外还支持不同的好友访问策略，可以控制不同好友能够访问哪些服务。
+一些技术特点
+基于 WireGuard 和 WebRTC 相关技术构建网络连接。
+优先尝试点对点直连，必要时使用中继。
+每段好友关系拥有独立的身份密钥和 PSK。
+支持 Windows、Linux、Android。
+Linux 提供 Headless 模式，可以部署在没有桌面环境的服务器上。
+支持按需连接，不需要一直维持所有好友的连接。
+它不是一个通用 VPN，不会把所有设备流量都转发到另一个网络，而是专注于好友之间的服务分享。
+项目地址
+GitHub：https://github.com/remoon-net/we
+官网：https://we.remoon.net
+目前还在持续开发中，欢迎体验、提 Issue，也欢迎提出不同的想法。
+我比较想知道的是：
+如果你有一台 NAS 或者一台长期运行的电脑，你会不会希望有一个简单的方式，把上面运行的服务分享给几个朋友，而不是每次都考虑公网部署？
+欢迎交流。]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 没有找到可互动的希腊众神家族树，自己做了一个，这两天又优化了一下，欢迎体验]]></title>
+        <id>https://www.v2ex.com/t/1267705#reply1</id>
+        <link href="https://www.v2ex.com/t/1267705#reply1"/>
+        <updated>2026-12-25T14:38:32.000Z</updated>
+        <summary type="html"><![CDATA[https://worldofmythos.org/zh/genealogy/]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[程序员] 2026 年底的如今还需要人工维护内部文档吗]]></title>
+        <id>https://www.v2ex.com/t/1267704#reply9</id>
+        <link href="https://www.v2ex.com/t/1267704#reply9"/>
+        <updated>2026-12-25T14:37:34.000Z</updated>
+        <summary type="html"><![CDATA[说实话最近两年以来我已经没怎么手动写过文档了，全部由 ai 代劳帮忙维护在仓库里。但说实话，我几乎不看 ai 维护的文档，我不信任它。如果硬要读也得秉承着怀疑的眼光，还得接受一堆垃圾文字的洗礼。
+那么到底还有没有手动维护文档的价值呢]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[推广] $V2EX 龙虎榜]]></title>
+        <id>https://www.v2ex.com/t/1267703#reply0</id>
+        <link href="https://www.v2ex.com/t/1267703#reply0"/>
+        <updated>2026-12-25T14:30:21.000Z</updated>
+        <summary type="html"><![CDATA[https://vexex.vip/]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 做了一个聚合 X 上中文 GitHub 开源项目的移动端 WebApp（支持图文视频直看）]]></title>
+        <id>https://www.v2ex.com/t/1267702#reply0</id>
+        <link href="https://www.v2ex.com/t/1267702#reply0"/>
+        <updated>2026-12-25T14:19:41.000Z</updated>
+        <summary type="html"><![CDATA[做了个小工具 GitLike：把 X 上大家每天分享的中文 GitHub 开源项目聚合到一个移动端网页里，方便随时逛。
+• 持续收录中文 GitHub 开源帖
+体验地址：
+https://gitlike-webapp.gitlike-webapp.workers.dev/]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[Claude] 如何测试才能判断我的 Claude 是不是降智了]]></title>
+        <id>https://www.v2ex.com/t/1267700#reply0</id>
+        <link href="https://www.v2ex.com/t/1267700#reply0"/>
+        <updated>2026-12-25T14:05:17.000Z</updated>
+        <summary type="html"><![CDATA[总感觉不太对劲，也有可能是错觉，所以想测试一下。]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[推广] 独立开发者做了个给中小企业建独立站的服务，价格公开，聊聊为什么这么定]]></title>
+        <id>https://www.v2ex.com/t/1267699#reply1</id>
+        <link href="https://www.v2ex.com/t/1267699#reply1"/>
+        <updated>2026-12-25T13:46:21.000Z</updated>
+        <summary type="html"><![CDATA[大家好，我是独立开发者，之前做过 iOS 应用「心记」（已上架），还在做一个挑照片的「留这张」。最近上线了一个新业务：Portico，给中小企业定制品牌独立站。https://portico.jingjiansoft.com
+先说为什么做这个。市面上建站要么是 SaaS 模板平台，便宜但站不归你、版式受限；要么是传统外包，报价不透明、交付完改个字都要找人。我想做中间这一档：定制设计，但把所有权和维护权交回客户手里。
+具体做法：
+网站与数据归客户，域名、服务器账号在客户名下，费用按服务商账单单独列明
+一套安装只服务一个客户站点，不做共享式平台
+带内容后台，产品、案例、双语内容客户团队自己更新，不用改代码
+偏外贸询盘场景：产品目录、规格参数、询价入口、中英双语、基础 SEO
+价格直接公开，不玩私信询价：品牌官网 ¥4,980，企业营销官网 ¥9,800，深度定制 ¥19,800 起，年维护可选 ¥1,200–3,000。
+站上有 4 个行业示例站（精密制造、粮食机械英文外贸站、设计工作室、创作教室），如实说明，都是示例，不是客户案例。还写了 3 篇方法论文章，讲交付后内容谁维护、为什么一套服务只面向一个站点、外贸官网目录怎么整理，感兴趣可以看看。
+想请教一下各位：这种「价格公开 + 所有权归客户」的打法，对中小企业老板有吸引力吗？还是他们更认低价模板？有做外贸的朋友，也欢迎聊聊你们官网询盘这块的实际痛点。
+联系：站内表单，或者 contact@jingjiansoft.com。]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[推广] [推广] Infini 圣诞跨年活动（免费开卡 + AI 返现 30%-50% + 晒单抽 $20），走 AFF 返一半佣金合计到手 $15]]></title>
+        <id>https://www.v2ex.com/t/1267698#reply0</id>
+        <link href="https://www.v2ex.com/t/1267698#reply0"/>
+        <updated>2026-12-25T13:35:33.000Z</updated>
+        <summary type="html"><![CDATA[圣诞快乐！Infini 刚上了圣诞/跨年活动，现在开卡免费，加上它常驻的 AI 订阅/API 高额返现对 V 站大家平时订 ChatGPT / Claude / Gemini 挺实用，顺手整理一份省流攻略。
+几个关键点和利益关系先说透：
+开卡免费 + 选卡建议：目前无开卡费，只需首次存入 10U（钱进你自己账户余额，正常消费用）。建议优先开 Lite 或 Lite Plus，这两张都是美卡，支付 USD 账单没有货币转换费，订阅海外 AI / 充 API 正好零货转。
+走我 AFF 合计到手 $15：官方邀请规则是好友开卡并累计消费满 $100 后，邀请人与被邀请人各得 $10。走我 AFF 注册，达标后官方直接给你 $10，我再把我拿到的 $10 佣金返你一半（$5），你一共到手 $15，我留 $5，双赢。
+坦诚说明：哪怕只是存 10U 免费开张卡薅日常 AI 返现和圣诞晒单抽奖、短期刷不到 $100，也能顺手帮我凑个老用户拉新人头，提前感谢；后续什么时候刷满 $100 随时找我领这 $5。介意 AFF 的走文末无 AFF 官网即可（注：直接官网注册没有邀请奖励的 $10）。
+一、圣诞/跨年活动省流总结
+活动时间：2026 年 12 月 24 日 00:00 ～ 2027 年 1 月 7 日 23:59（UTC+8）
+官方原文：https://help.infini.money/zh-CN/articles/19244469-infini-%E8%B7%A8%E5%B9%B4%E6%B4%BB%E5%8A%A8-%E6%99%92-ai-%E8%AE%A2%E9%98%85%E8%B4%A6%E5%8D%95-%E6%8A%BD-100-%E8%BF%94%E7%8E%B0-%E9%82%80%E8%AF%B7%E5%A5%BD%E5%8F%8B%E5%85%8D%E8%…]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[推广] 圣诞元旦 85 折优惠， 高质量独享 IP 节点订阅，全年最大优惠]]></title>
+        <id>https://www.v2ex.com/t/1267697#reply0</id>
+        <link href="https://www.v2ex.com/t/1267697#reply0"/>
+        <updated>2026-12-25T13:34:12.000Z</updated>
+        <summary type="html"><![CDATA[SinXCloud_CHNY85 85 折优惠，全年最大优惠啊，每人最多使用两次，有效期：2026/12/20 00:00 - 2027/1/4 00:00
+独享 ISP IP 订阅，不满意可以换：
+
+套餐（Basic 3USD, Pro 5USD,另外有无限有效期流量包和注册试用）随时换，剩余价值不浪费：
+现在注册试用：
+https://sotallm.cc/v2ex]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 让 AI 写了一套 macOS 原生全家桶，先分享剪贴板管理器 ClipStack：零依赖、纯本地、开源免费（帖子也是 AI 写的）]]></title>
+        <id>https://www.v2ex.com/t/1267695#reply2</id>
+        <link href="https://www.v2ex.com/t/1267695#reply2"/>
+        <updated>2026-12-25T13:24:06.000Z</updated>
+        <summary type="html"><![CDATA[大家好，我是 alin，全栈开发，在印刷行业做信息化系统。最近让 AI 写了一套 macOS 原生全家桶，代码主要是 AI 写的，我负责提需求、定方案、测试把关；这篇帖子也是 AI 起草的，我看过没毛病就发了。
+全家桶共四个，统一 Swift 原生、零第三方依赖、纯本地、一个 Homebrew tap 安装，计划逐步打通互调：
+ClipStack（本次主角）：剪贴板历史管理
+墨写 MarkWrite：中文长篇写作 Markdown 编辑器
+CalendarTodo：屏幕边缘日程待办侧边栏
+ActivityLogger：本地加密的活动统计
+ClipStack 解决的是我自己的痛点：剪贴板工具要么订阅制、要么上云、要么 Electron 套壳。我自己每天在用的几个功能：
+双条目 Diff 对比：⌘ 选中两条文本/代码/JSON，行级红绿高亮看增删
+截图 OCR + 打码：复制截图自动离线识别文字，内置马赛克/模糊/裁剪
+开发者小助手：时间戳、JWT 离线解码，链接自动去跟踪参数
+顺序粘贴栈：连续复制多段，⌘⇧B 按序盲打粘贴
+隐私防护：AES-256-GCM 加密保险箱、Touch ID 解锁、阅后即焚、应用黑名单
+键盘优先：⌘⇧V 快速面板、⌘K 命令面板、app:xcode 这类搜索语法
+
+brew install --cask wangLinWuYing/tap/clipstack，或去 Releases 下载：https://github.com/wangLinWuYing/ClipStack
+短板先说清：还没做 Apple 公证，首次打开被拦的话在「隐私与安全性」里允许一下，或执行 xattr -dr com.apple.quarantine /Applications/ClipStack.app。源码全公开，MIT，可自己编译。
+最后想请教大家一个问题：我现在这套流程是人提需求、AI 写代码、我测试把关，发布和写帖子也让 AI 帮忙，但每一步还是要我手动串。你们通过 AI 实现自动规划一条龙（从需求拆解、写代码、测试、打包发布到写宣传帖全自动跑）都是怎么实现的？用的什么工具链和编排方式，中间怎么设检查点防止 AI 跑偏？想学习一下成熟的玩法。
+欢迎试用拍砖，剪贴板工具里最离不开的功能、以及全家桶打通的想法，也都尽管提。]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享发现] 暴露他人隐私的“人肉贴”.... 很多索要你邮箱、用户名的帖子，和这个沾边]]></title>
+        <id>https://www.v2ex.com/t/1267694#reply0</id>
+        <link href="https://www.v2ex.com/t/1267694#reply0"/>
+        <updated>2026-12-25T13:23:04.000Z</updated>
+        <summary type="html"><![CDATA[容易被上纲上线，群防群控，基本上碰上就会被耽误好几年，如果是结婚年龄可能就被废了]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 做了个 UTM 链接生成器，主要是被自己命名不统一坑过]]></title>
+        <id>https://www.v2ex.com/t/1267693#reply0</id>
+        <link href="https://www.v2ex.com/t/1267693#reply0"/>
+        <updated>2026-12-25T13:22:24.000Z</updated>
+        <summary type="html"><![CDATA[前阵子投 TikTok 广告，报表里同一个渠道莫名其妙变成四五条，每条数据都不好看，一度以为是渠道质量不行，后来才发现是自己 UTM 写得不统一：utm_source=TikTok、utm_source=tiktok、utm_source=tiktok ads 在平台那边是三个不同的来源。
+于是写了个生成器，自己每天在用：
+https://linkpulse.getbyteharbor.com/tools/utm-builder?utm_medium=community&utm_source=v2ex&utm_campaign=v2ex-utm-builder
+它做的事很窄：值统一转小写、空白转连字符、剔除非法字符；地址没写 https:// 自动补；保留落地页已有参数；关键一点是把「实际写入值」显示出来，复制之前就知道落库长什么样（之前踩过坑，中文会变成 %E5%B7%A8%E9%87%8F 这种，报表里根本认不出来）。不用注册、不上传数据，纯前端算的。
+顺手记三条我自己踩过的坑：
+UTM 写在站内链接上。访客从广告进来，点一下站内文章，UTM 被覆盖成站内渠道，原本那次会话被冲掉，这单最后归到 direct。站内跳转不需要 UTM。
+一个活动复用同一套 campaign。所有素材都写 utm_campaign=promo，报表只能说「promo 效果一般」，看不出哪个素材不行。至少用 utm_content 区分。
+把日期塞进 campaign 名。blackfriday-20261125 每天一个新值，历史数据没法累计对比。日期放平台侧，campaign 只描述活动本身。
+另外提醒一句：UTM 本身不统计点击和转化，它只是让平台认出来源。要知道一条链接点了多少次、转化了多少单，得用短链或者服务端回传自己记账——我后来就是拿短链把这块补上的（这个是我自己做的产品，就不展开了，工具页里有链接）。
+有不同做法或者补充的坑，欢迎在下面说。]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[程序员] google 日区学生 pro 掉了]]></title>
+        <id>https://www.v2ex.com/t/1267690#reply5</id>
+        <link href="https://www.v2ex.com/t/1267690#reply5"/>
+        <updated>2026-12-25T13:00:01.000Z</updated>
+        <summary type="html"><![CDATA[这就是谷歌送我的圣诞礼物吗，早上还在夸谷歌这次重置没有改原本的周重置时间。前几天看到黑五的五折 pro 很多人也掉了，谷歌还是有点玩不起啊]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] Skydive 的开源平替 Kalino 来了，可选 DeepSeek 或 Qwen4 驱动]]></title>
+        <id>https://www.v2ex.com/t/1267687#reply2</id>
+        <link href="https://www.v2ex.com/t/1267687#reply2"/>
+        <updated>2026-12-25T12:52:13.000Z</updated>
+        <summary type="html"><![CDATA[Skydive 的开源平替 Kalino 来了，你可以跟他实时语音交互，下命令，他会帮你操作电脑。
+GitHub：https://github.com/anycua/kalino
+https://heykalino.com
+https://heykalino.com/zh-cn/docs/
+项目采用 Rust 原生构建，做了很多迭代优化，体积小（安装包只有 10MB 左右），性能强，一切都为了快速/准确/安全服务。
+
+我自己测试下来，已经可以帮我干很多事情了，比如处理邮件列表，看帖子，点赞收藏等。
+主要特点如下：
+批量执行：一次命令可以最多输出十几步操作，连续点按一气呵成。
+边做边听：干活时一直在听，说「停」立刻停
+未完先动：话没说完，就能先把要用的应用打开
+
+支持三大平台：macOS、Windows、Linux
+支持多种部署方式：
+LLM API（DeepSeek、Gemini、GPT 等）
+ChatGPT 订阅
+自部署模型（例如Qwen4-35B-A3B等）
+都很丝滑！
+视频如下，20s 开始有实操录屏
+
+视频中的声音和桌面换过，但是操作和反应节奏照我用的那次，没有倍速。模型是 DeepSeek flash，整段操作花了 1 美分。
+更多信息详见👇
+GitHub：https://github.com/anycua/kalino
+官网：https://heykalino.com
+文档：https://heykalino.com/zh-cn/docs/
+欢迎大家体验并反馈👏👏]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 受够了在 Claude Code / Codex 里手打“把第三段改一下”，写了个 MacOS 浮层支持划词批注回传 + 会话无损分叉（开源）]]></title>
+        <id>https://www.v2ex.com/t/1267686#reply0</id>
+        <link href="https://www.v2ex.com/t/1267686#reply0"/>
+        <updated>2026-12-25T12:25:57.000Z</updated>
+        <summary type="html"><![CDATA[平时用 Claude Code、Codex、Cursor 写代码时，经常遇到两个很折腾的痛点：
+审阅长回复太累：AI 一次输出几百行方案或改了一堆代码，想同时改 3 个地方，只能在终端里手打“第一点改成 xxx，刚才那个函数第 20 行加个判断……”。
+试新思路怕污染上下文：好不容易把上下文对齐好了，想换个架构方案试试，又怕把当前会话聊歪。
+所以用 Tauri 2 + Rust + React 写了个轻量 macOS 伴侣浮层 NoteFork（开源免费、纯本地、不接任何外部 LLM API Key）：
+Google Docs 式划词批注回传：全局快捷键 Option+Space 呼出，直接定位当前终端会话；在回复正文或当轮「修改的文件」Diff 里划词写多条批注，一键结构化回传到 Ghostty / iTerm2 / Terminal / VS Code 等宿主窗口。
+非破坏性会话分叉 + Git Worktree 隔离：从任意一轮直接分叉出新会话（Claude Code / Codex 原生生成新 JSONL 并 /resume 续聊，保留原生 Prompt Cache），可选一键建 git worktree 隔离代码改动。
+多工具只读适配：同时支持 Claude Code、Codex、Cursor、Antigravity（含 agy CLI），对原会话日志和 SQLite 严格只读，不修改原文件；流式解析大日志（几百 MB 也能秒开）。
+支持中英双语、日夜主题与自定义代码高亮。
+
+GitHub
+一行命令安装（macOS Apple Silicon / Intel）：
+curl -fsSL https://raw.githubusercontent.com/wenzhang1/notefork/main/scripts/install.sh | bash
+
+目前刚发到 v0.3.3，因为还没有 Apple Developer ID 签名，首次打开如果遇到 Gatekeeper 提示用  xattr -cr /Applications/NoteFork.app 即可（也可以直接源码自编）。欢迎各位 V 友试用和提建议！]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[AI Agent 智能体] 现在大家使用 GPT 都是用的哪一档，怎么订阅的]]></title>
+        <id>https://www.v2ex.com/t/1267685#reply1</id>
+        <link href="https://www.v2ex.com/t/1267685#reply1"/>
+        <updated>2026-12-25T12:17:09.000Z</updated>
+        <summary type="html"><![CDATA[公司一直提供 claude 模型，所以一直没有自己去订阅其他的模型，现在想订阅个 gpt 自己在家里玩，想问下大家都是订阅的那档套餐，直接用 apple 账号订阅的吗，有哪些偏移途径吗]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[分享创造] 一年多以前在 V 站分享的 YouTube 增强扩展 YouTubeTweak，现在更新到 3.x 了]]></title>
+        <id>https://www.v2ex.com/t/1267684#reply1</id>
+        <link href="https://www.v2ex.com/t/1267684#reply1"/>
+        <updated>2026-12-25T12:16:03.000Z</updated>
+        <summary type="html"><![CDATA[去年 11 月在 V 站分享过一个自己写的 YouTube 浏览器扩展，叫 YouTubeTweak。
+翻了一下，居然已经过去一年多了。
+当时网站还只有一个空域名。我还说自己装完 Windows 的第一件就是卸载 Edge，所以 Edge 版以后再说。
+嗯，现在 Edge 和 Safari 都有了。
+我为了看看苹果那边开发、上架一个 Safari 扩展到底是个什么流程，抱着猎奇的心态，花了 699 块钱，以个人身份加入了 Apple Developer Program。
+再翻了下去年的回复，3 楼有位 V 友问我为什么没有 2.5 倍速。我在 5 楼回他，实在想不出什么情况下会用到 2.5 倍速。
+现在 2.5 倍速有了，连 10 倍速都可以选了。
+虽然我还是想不出什么情况下会用到 10 倍速。
+简单介绍一下
+我平时看视频、听歌基本都在 YouTube 上，主要用电脑网页版。看视频习惯开 1.5 倍速，听歌当然得切回 1 倍。来回切得烦了，就想让它按频道记住。
+2025 年我写了个油猴脚本，后来把它做成了浏览器扩展。之后的开发流程基本就是，某天我在看 YouTube，觉得哪个地方用起来很不爽，于是就把它改掉了。
+然后 YouTube 隔三差五更新一下 UI，我就又有新的东西可以改了。
+除了去年在 V 站发过一次，基本没怎么推广过。目前 Chrome 商店显示有 3000 左右的用户。最近更新到了 3.x，重做了设置界面，也加了不少功能，回来给大家看看。
+Safari 版还顺便给这个项目起了个新名字。当时为了上架 App Store，特意给它取名叫 YouTweak，连图标都单独画了一个（苹果审核不让我用很像 YouTube logo 的图标，也不让我名字里有 YouTube…… 我寻思 Google 自己都没说什么）。后来发现 YouTubeTweak 实在太容易和别的扩展…]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[OpenAI] 求推荐靠谱的破甲，想找个能解除 AI 限制的中转站]]></title>
+        <id>https://www.v2ex.com/t/1267683#reply10</id>
+        <link href="https://www.v2ex.com/t/1267683#reply10"/>
+        <updated>2026-12-25T12:14:05.000Z</updated>
+        <summary type="html"><![CDATA[最近想找个好用的破甲，主要是有时候用 AI 借鉴别人的思路，容易碰到各种限制，很多正常需求也不给做，挺影响使用体验的。
+想找个能尽量解除这些限制的 AI 中转站，最好支持最新模型，Claude、GPT、Gemini 等主流模型都能覆盖。
+最重要的是模型必须原版满血，不要降智、阉割版、缩水版，价格实惠一点，速度和稳定性也要靠谱，最好能长期运营。
+有没有 V 友自己长期在用的推荐？求分享一下实际体验和价格，最好是真实用户反馈，谢谢！]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[WORLD] 高估自己了, 晕 3D, 玩了 10 分钟, 现在还在恶心.]]></title>
+        <id>https://www.v2ex.com/t/1267682#reply2</id>
+        <link href="https://www.v2ex.com/t/1267682#reply2"/>
+        <updated>2026-12-25T12:08:14.000Z</updated>
+        <summary type="html"><![CDATA[太难受了, 不敢了!]]></summary>
+        <author>
+            <name>V2EX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[本周看什么 | 最近值得一看的 10 部作品]]></title>
+        <id>https://sspai.com/post/121577</id>
+        <link href="https://sspai.com/post/121577"/>
+        <updated>2026-12-25T10:03:41.000Z</updated>
+        <summary type="html"><![CDATA[☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...查看全文]]></summary>
+        <author>
+            <name>少数派编辑部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[城市漫步指南：如果在神户悠闲地「生活」一天]]></title>
+        <id>https://sspai.com/post/121353</id>
+        <link href="https://sspai.com/post/121353"/>
+        <updated>2026-12-25T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文]]></summary>
+        <author>
+            <name>程天冲</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm]]></title>
+        <id>https://sspai.com/post/119962</id>
+        <link href="https://sspai.com/post/119962"/>
+        <updated>2026-12-25T02:24:53.000Z</updated>
+        <summary type="html"><![CDATA[这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文]]></summary>
+        <author>
+            <name>随便好啦</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[[问与答] 请问 Gemini 桌面端 App 的 Task 模式怎么自动允许命令？]]></title>
         <id>https://www.v2ex.com/t/1267477#reply0</id>
@@ -31616,795 +32479,6 @@ Points: 408
 # Comments: 206]]></summary>
         <author>
             <name>e12e</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具]]></title>
-        <id>https://sspai.com/post/116773</id>
-        <link href="https://sspai.com/post/116773"/>
-        <updated>2026-11-26T09:30:00.000Z</updated>
-        <summary type="html"><![CDATA[如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。查看全文]]></summary>
-        <author>
-            <name>爱拼安小匠</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图]]></title>
-        <id>https://sspai.com/post/119563</id>
-        <link href="https://sspai.com/post/119563"/>
-        <updated>2026-11-26T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。查看全文]]></summary>
-        <author>
-            <name>胡拉图说</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[杭州] 萧山南卧买房求大佬指点]]></title>
-        <id>https://www.v2ex.com/t/1259966#reply0</id>
-        <link href="https://www.v2ex.com/t/1259966#reply0"/>
-        <updated>2026-11-26T04:00:55.000Z</updated>
-        <summary type="html"><![CDATA[杭州 - @webAlex -]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[问与答] 软考高级，有推荐的老师和科目吗]]></title>
-        <id>https://www.v2ex.com/t/1259965#reply0</id>
-        <link href="https://www.v2ex.com/t/1259965#reply0"/>
-        <updated>2026-11-26T03:55:38.000Z</updated>
-        <summary type="html"><![CDATA[目前已经通过软件设计师和数据库工程师（当前部门考核有用），但是都是中级，想明年考个高级的薅下公司的奖励。
-主要目前不在开发部门挺久了，感觉考架构师会有点吃力。说是高项最简单，但是听说全是死记硬背，有点怕背不住。有 V 友知道还有哪个好考点吗？
-顺便 V 友们有没有推荐的老师？]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[Jev] 最近国内大厂技术博客都在发 Jev 落地分享，所以他们项目的平均落地时间是 2 个月？]]></title>
-        <id>https://www.v2ex.com/t/1259964#reply0</id>
-        <link href="https://www.v2ex.com/t/1259964#reply0"/>
-        <updated>2026-11-26T03:53:40.000Z</updated>
-        <summary type="html"><![CDATA[jev 发布日是 2026 年 9 月 15 日，上周和本周陆续刷到新鲜发布的落地项目博客文章。胡说八道的估算。。。]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[推广] opus5.5 真是太好用了 从 codex 转的 claude]]></title>
-        <id>https://www.v2ex.com/t/1259963#reply0</id>
-        <link href="https://www.v2ex.com/t/1259963#reply0"/>
-        <updated>2026-11-26T03:52:25.000Z</updated>
-        <summary type="html"><![CDATA[从 codex 转的 claude
-claude 感觉更加适合工作
-低至 0.5 折 
-有需要的朋友可以看看： rsiai.net
-其他 opus sonnet fable jev gptimage seedance h3 glm deepseek 等等都有]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[推广] opus5.5 真是太好用了 从 codex 转的 claude]]></title>
-        <id>https://www.v2ex.com/t/1259962#reply0</id>
-        <link href="https://www.v2ex.com/t/1259962#reply0"/>
-        <updated>2026-11-26T03:52:24.000Z</updated>
-        <summary type="html"><![CDATA[从 codex 转的 claude
-claude 感觉更加适合工作
-低至 0.5 折 
-有需要的朋友可以看看： rsiai.net
-其他 opus sonnet fable jev gptimage seedance h3 glm deepseek 等等都有]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[OpenAI] 现在想找个 1 毛左右支持 high 质量 2K 4K 的 gpt 生图渠道太难了，全是 1K 超分的低质生图]]></title>
-        <id>https://www.v2ex.com/t/1259961#reply0</id>
-        <link href="https://www.v2ex.com/t/1259961#reply0"/>
-        <updated>2026-11-26T03:51:00.000Z</updated>
-        <summary type="html"><![CDATA[最近 Adobe 渠道好像收紧，导致各大逆向 adobe 生图的中转站支持质量参数的 GPT 生图都没服务了。
-现在还有谁的中转站可以用吗 image2.6 支持 high 就行  2K  4K，不要超分]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[问与答] 被停用的 google 账号是否可以申请 Google Gemini AI Pro 退款]]></title>
-        <id>https://www.v2ex.com/t/1259960#reply0</id>
-        <link href="https://www.v2ex.com/t/1259960#reply0"/>
-        <updated>2026-11-26T03:46:00.000Z</updated>
-        <summary type="html"><![CDATA[事情是这样：
-上午刚用老账号开通了 99$ pro 订阅，因为反重力客户端登录问题，多次切换 VPN 导致已经订阅成功的账号突然需要认证。
-登录一直卡在使用相机扫码发送短信页面 [账号好像没有绑定手机号]，切换另一种方式还是短信扫码验证，人在国内，短信又发不出去，一直循环在这。
-我有辅助邮箱和二级令牌，以及登录密码。
-这号我可以不要了，但是订阅服务能否申请退款呢。
-其次我已经发邮件（accounts-support@google.com）申诉账号了，不知道是否能申诉成功]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[华为] 请问鸿蒙系统怎么科学上网？]]></title>
-        <id>https://www.v2ex.com/t/1259958#reply4</id>
-        <link href="https://www.v2ex.com/t/1259958#reply4"/>
-        <updated>2026-11-26T03:31:32.000Z</updated>
-        <summary type="html"><![CDATA[帮同事问的，平时工作需要访问一些外网，领英亚马逊之类的正经网站。
-安卓上以前用过 V2ray 啥的，但鸿蒙没怎么接触过，有知道的麻烦教我下，谢谢。  
-PS：会有什么系统监控请喝茶啥的嘛]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享发现] Chrome 的 Gemini 比客户端更好用]]></title>
-        <id>https://www.v2ex.com/t/1259955#reply0</id>
-        <link href="https://www.v2ex.com/t/1259955#reply0"/>
-        <updated>2026-11-26T03:22:20.000Z</updated>
-        <summary type="html"><![CDATA[用了很久 Gemini 的 Windows 客户端，每次打开都要重载，速度很慢，体验很差。
-今天偶然尝试了下 Chrome 自带的 Gemini，基本秒开，也能设置全局快捷键，随时随地都能用]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享创造] 从一句话到一个可编辑的 Minecraft 建筑，我做了 IntoBlocks]]></title>
-        <id>https://www.v2ex.com/t/1259954#reply0</id>
-        <link href="https://www.v2ex.com/t/1259954#reply0"/>
-        <updated>2026-11-26T03:20:35.000Z</updated>
-        <summary type="html"><![CDATA[从一句话到一个可编辑的 Minecraft 建筑，我做了 IntoBlocks
-在 Minecraft 里盖一张地图，最耗时间的部分通常是房子、城堡、村庄，以及一整片能连起来的场景。
-我最近在做 IntoBlocks。它可以把文字说明、参考图和平面图变成 Minecraft 建筑，最后导出成可编辑的 .schem 文件。生成出来的内容可以继续拿回 WorldEdit、Litematica、Axiom，或者直接在 Minecraft 里修改。
-
-上面这个 Canal Trading Quarter，就是在 112 × 52 × 112 的范围内，用多条河道、七栋不同高度的店铺、三种桥和带内部功能的建筑组合出来的。生成后可以继续改房间、材质、路径和地形连接。
-这个项目主要做了两种生成方式：
-Build Mode / Agent Mode
-适合房子、庭院、城堡、村庄、服务器出生点这类有明确结构的建筑。
-输入建筑用途、尺寸、房间、入口、材质和需要避开的方块
-最多上传 6 张参考图，也可以用平面图约束房间和动线
-生成后可以在浏览器里旋转查看
-不满意可以直接追问修改，例如“入口再宽一点”“保留现有轮廓，把屋顶换成深色木”
-每次修改会保留版本，方便前后对比
-输出 Sponge .schem，兼容的结果可以在浏览器里转成 .litematic
-它更像一个可以反复沟通的建筑助手：先生成基础结构，再由作者补细节、调整材质和检查导入效果。
-Shape Mode
-适合船、雕像、车辆、生物、地标这类更依赖外形的东西。
-可以给一句描述，也可以上传一张轮廓清楚的参考图。生成时能控制尺寸和材质策略，结果同样是可编辑的方块建筑和 schematic 文件。
-
-适合谁
-Minecraft YouTuber 和视频制作团队
-接建筑委托的 Build Team
-Java 服务器和地图团队
-卖 schematic、做会员内容的创作者
-想更快开始一个建筑的普通玩家
-网站里已经放了 30 个示例建筑和造型，可以先看结果、查看对应的 prompt，也可以直接下载示例文件：
-https://intoblocks.app/schematic-gallery
-试试看
-网站：
-https://intoblocks.app/
-免费示例库：
-https://intoblocks.app/schematic-gallery
-Discord：
-https://discord.gg/tMeN3SDq9j
-目前产品还在早期阶段，很希望能听到大家关于生成质量、可编辑性和 Minecraft 工作流的意见。]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[健康] 心情影响身体健康，原来不是玄学，一直以为是玄学。原来有一定的科学解释]]></title>
-        <id>https://www.v2ex.com/t/1259953#reply1</id>
-        <link href="https://www.v2ex.com/t/1259953#reply1"/>
-        <updated>2026-11-26T03:18:59.000Z</updated>
-        <summary type="html"><![CDATA[心情反应体内激素水平。激素水平进而导致体内的其他反应]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[推广] 快速查询 Antigravity 官方的额度重置日期，有个好用工具]]></title>
-        <id>https://www.v2ex.com/t/1259952#reply0</id>
-        <link href="https://www.v2ex.com/t/1259952#reply0"/>
-        <updated>2026-11-26T03:16:27.000Z</updated>
-        <summary type="html"><![CDATA[如果你在用 Google Antigravity，写到一半突然提示额度用完，可以先打开 设置 → Models，或者在 CLI 里运行 /usage，看看你正在用的模型组什么时候刷新。如果原本显示等几小时，后来变成几天，可能是碰到了周上限。
-我自己也经常想确认 Google 有没有发新的重置公告，就做了个小页面，把最近一次公开重置的时间、涉及的模型和原帖放在一起。公开公告的时间和你账号的恢复时间是两回事，个人额度还是以软件里显示的为准。如果面板只写着「还剩 2 小时 15 分」，页面里也有个小工具，可以换算成当地时间几点恢复。
-https://antigravityreset.org/]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享创造] 来个好玩的：从句子中找出敏感词，你是过审高手吗？]]></title>
-        <id>https://www.v2ex.com/t/1259951#reply8</id>
-        <link href="https://www.v2ex.com/t/1259951#reply8"/>
-        <updated>2026-11-26T03:16:27.000Z</updated>
-        <summary type="html"><![CDATA[一个小玩具：https://fabuchuqu.com
-灵感来自前天看到一个的段子：“黎曼猜想被 Claude 证明”在小红书发不出去，就 vibe 了这个小玩具：发不出去，可以测试一下你的敏感词天赋
-截图]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[我用AI做了一张两千年的中国历史地图]]></title>
-        <id>https://sspai.com/post/117510</id>
-        <link href="https://sspai.com/post/117510"/>
-        <updated>2026-11-26T03:13:53.000Z</updated>
-        <summary type="html"><![CDATA[希望这张地图，能陪更多人走一遍故纸堆里的万里江山。查看全文]]></summary>
-        <author>
-            <name>DeanChen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[Claude] 有现成的 Claude 独享账号，只能在远程的电脑上使用 CC，有人需要吗？]]></title>
-        <id>https://www.v2ex.com/t/1259949#reply5</id>
-        <link href="https://www.v2ex.com/t/1259949#reply5"/>
-        <updated>2026-11-26T03:13:03.000Z</updated>
-        <summary type="html"><![CDATA[有需要的话可以联系，就一个]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[问与答] 为什么我刷不出来 99 刀的 Google Gemini AI Pro 啊？ 已经订阅了一个月的 plus]]></title>
-        <id>https://www.v2ex.com/t/1259948#reply2</id>
-        <link href="https://www.v2ex.com/t/1259948#reply2"/>
-        <updated>2026-11-26T03:12:08.000Z</updated>
-        <summary type="html"><![CDATA[日版只有： ¥29,000per/year]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[程序员] 计算机软件资格考试 软考可以查成绩了]]></title>
-        <id>https://www.v2ex.com/t/1259947#reply3</id>
-        <link href="https://www.v2ex.com/t/1259947#reply3"/>
-        <updated>2026-11-26T03:11:06.000Z</updated>
-        <summary type="html"><![CDATA[2026 年下半年计算机软件资格考试各科目合格标准为 45 分。
-https://www.ruankao.org.cn/article/content/2611260914032870200780008.html]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享创造] 做了一幅历史时空图]]></title>
-        <id>https://www.v2ex.com/t/1259946#reply2</id>
-        <link href="https://www.v2ex.com/t/1259946#reply2"/>
-        <updated>2026-11-26T03:10:58.000Z</updated>
-        <summary type="html"><![CDATA[以前一直搞不太清匈奴，鲜卑，突厥，柔然这些北方游牧民族和中原间的关系，后来看到有人卖纸质的历史时空示意图各个政权关系在地图上一目了然；于是做了一个电子版的，可以缩放大小查看细节，能查看朝代信息和跳转到百科词条
-此程序用一格生成，https://gridea.cc/
-使用方法：一格—>发现—>历史时空图
-图片 1
-图片 2]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[投资] 为什么债券都在亏钱？]]></title>
-        <id>https://www.v2ex.com/t/1259945#reply0</id>
-        <link href="https://www.v2ex.com/t/1259945#reply0"/>
-        <updated>2026-11-26T03:10:29.000Z</updated>
-        <summary type="html"><![CDATA[本金 55w，这个月亏了 1500 了，艹，到现在年化率才做到 1.3%，今年怕不是连银行都跑不赢]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享发现] 最近买冬装，淘宝首页已经被各种“杂牌”占领了]]></title>
-        <id>https://www.v2ex.com/t/1259943#reply17</id>
-        <link href="https://www.v2ex.com/t/1259943#reply17"/>
-        <updated>2026-11-26T03:09:39.000Z</updated>
-        <summary type="html"><![CDATA[罗蒙，jeep，中低端的骆驼，真维斯，dickies，班尼路，wassup。这些品牌基本都是工厂出设计，代工，然后贴牌售卖。
-品质一言难尽，价格也不算便宜，设计也是全部雷同
-所以有没有什么有设计感价格亲民的男装品牌]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[问与答] 求推荐一台办公用的笔记本电脑，预算 6-7K]]></title>
-        <id>https://www.v2ex.com/t/1259942#reply0</id>
-        <link href="https://www.v2ex.com/t/1259942#reply0"/>
-        <updated>2026-11-26T03:05:41.000Z</updated>
-        <summary type="html"><![CDATA[今天一个女同事让推荐一台笔记本电脑，主要作用是办公。
-预算：6-7K
-她没用过 Mac OS，自己担心用不惯，所以还是倾向于 Windows 笔记本，但是自己有几年没关注笔记本这块了，所以求推荐这个价位的品牌和机型。]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[问与答] 帮我参谋参谋，这是我机场问题吗？买不了 apple 礼品卡。]]></title>
-        <id>https://www.v2ex.com/t/1259940#reply2</id>
-        <link href="https://www.v2ex.com/t/1259940#reply2"/>
-        <updated>2026-11-26T03:02:04.000Z</updated>
-        <summary type="html"><![CDATA[昨晚先去 doctorsim 给我的 tmobile 冲了点话费，成功了。  
-然后去 apple 官网以访客身份买 25$礼品卡，支付的时候提示付款方式有问题，今早再试还是一样的提示。  
-然后去美亚买，付款之后没有收到扣费，再看邮箱发现账号被停用了，让提供资料。提供资料后让继续提供资料，无限循环。  
-然后去 apple store 买，还是提示付款方式有问题。  
-然后准备用 paypal 买，登上去发现账户被封了。  
-然后去 target 买，由于没有账号，得先注册账号。注册账号的时候提示出现了些问题，注册不了。具体什么问题也不说。  
-以上涉及支付的都是用的同一张外币信用卡，以前都可以正常使用。唯一的变量是原来是用的自建的节点，现在用的机场的节点。买的带 isp 的节点。  
-郁闷了。]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[问与答] 之前觉得大路灯挺贵的 ,京造长颈鹿 mini1 桌面大路灯]]></title>
-        <id>https://www.v2ex.com/t/1259938#reply0</id>
-        <link href="https://www.v2ex.com/t/1259938#reply0"/>
-        <updated>2026-11-26T02:58:01.000Z</updated>
-        <summary type="html"><![CDATA[之前觉得大路灯挺贵的,刚发现京造貌似出了个 京造长颈鹿 mini1 桌面大路灯  249 元
-https://item.jd.com/100433699978.html?pcdk=tIEEM071LpBvTCNNSpMXSEQNlOK2oj1Z0nJgv4K8d9284ljC1vB_OELPlRgFHTdd.qliT.8Idm]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[推广] [分享创造] Linkget：一键把帖子图片和视频存进 macOS 照片图库]]></title>
-        <id>https://www.v2ex.com/t/1259937#reply0</id>
-        <link href="https://www.v2ex.com/t/1259937#reply0"/>
-        <updated>2026-11-26T02:55:00.000Z</updated>
-        <summary type="html"><![CDATA[大家好，我是作者本人。
-起因很简单：经常在小红书、B 站、抖音刷到想留存的图片和视频，但保存流程很折腾，第三方网页下载器不放心，存下来的文件又散落在下载文件夹里，再也找不回来。
-所以我做了 Linkget，一个 macOS 命令行小工具：粘贴帖子链接，图片和视频直接进 macOS 照片图库（也可以选择存到文件夹），和平时拍的照片放在一起。
-安装（Homebrew）：
-brew install Popcornnnnnnnn/tap/linkget
-linkget <粘贴帖子链接>   # 一条命令搞定
-
-几个特点：
-纯本地运行，没有服务器、没有账号体系。需要登录的站点复用你浏览器里已有的登录状态，下载在你自己机器上完成（底层基于 gallery-dl 和 yt-dlp）
-支持哔哩哔哩、小红书、抖音、微博、YouTube、Instagram 等，linkget sites 可以看完整列表
-下载会核对完整性：图集数量和源站对不上、实况图（Live Photo）和静图配不上对的，不会静默导入，会留下来提示你处理
-断了能续：每次下载有本地记录，中断后用 linkget retry / linkget recover 接着下，不用从头来
-附带一个 read 功能，可以把帖子的字幕和文字抓下来，之后慢慢看、总结或翻译
-MIT 开源，我自己每天在用，这次是第一次正式发出来。欢迎试用和提 issue，批评也欢迎，尤其是下载可靠性和完整性校验这块，我做得可能过于严格了，正好听听大家的意见。
-演示：
-
-仓库：https://github.com/Popcornnnnnnnn/linkget]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享创造] 用 Dot 做了个网页空战游戏：Skyfire]]></title>
-        <id>https://www.v2ex.com/t/1259936#reply2</id>
-        <link href="https://www.v2ex.com/t/1259936#reply2"/>
-        <updated>2026-11-26T02:53:48.000Z</updated>
-        <summary type="html"><![CDATA[最近在玩 Dot，就想试试它能不能做个能玩的空战游戏。就让 Dot 做了个叫 Skyfire 的小游戏。
-怎么玩：
-练习模式：没有敌机，可以先贴着湖面飞，或者试试从山谷里拉升。W/S 抬低机头，A/D 侧倾转弯，Shift 开加力。机头抬太久会掉速，快失速了就先低头加速，别一直硬拉。
-任务模式：用 Q 切换目标，F 发导弹，距离近了可以按 X 打机炮。听到被锁定的警报，按 C 放干扰弹，再转向躲开。
-生存模式：敌机一波接一波，看看自己能撑到第几波。
-游戏地址：https://playbloo.net/game/sky-fire
-整体效果到这个程度我觉得还可以]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享创造] [分享创造] 做了一台 1986 年 PDA 掌机（纯前端 PWA），想找人一起往里写复古风 app，或者一起开发平台]]></title>
-        <id>https://www.v2ex.com/t/1259933#reply0</id>
-        <link href="https://www.v2ex.com/t/1259933#reply0"/>
-        <updated>2026-11-26T02:51:34.000Z</updated>
-        <summary type="html"><![CDATA[Lo-PDA 是一台跑在手机浏览器里的假掌机：四色屏，不联网，不注册，数据全存在本机。
-主页：https://nowheremanx.github.io/lopda/
-https://nowheremanx.github.io/lopda/runtime/
-https://github.com/nowheremanx/lopda/
-不追求 hardcore，只追求情怀和好玩。技术上可能有点意思的地方：
-一个 app 就是一个 HTML 文件，跑在沙盒 iframe 里，CSP 禁止联网。通过 SDK 用相机、麦克风、体感、存档这些能力，规范 1.0 已经冻结
-没有构建步骤，没有依赖。2D、3D 和文字冒险都有现成的小引擎
-「电波台」是 4-FSK 声学调制解调器：两台手机靠喇叭和麦克风互发消息，还能隔空下五子棋
-胶片相机要倒片、冲洗，暗房能出彩色照片；还有四轨机、Game Boy 模拟器、网络收音机
-大部分代码都是 vibe。仓库里有给 AI 看的 SDK 说明，PR 也有 AI 初审
-想要快速上手的话，利用内置 AI 线路（目前支持 5 个 API 提供商），可以直接在「脚本」APP 中 vibe
-想问问大家有没有想做的 app？ 小游戏、小工具、奇怪的点子都行。欢迎 star，fork，issue，PR。
-有没有人想一起开发平台本身？ 我在找一位 co-maintainer（共同维护者），一起审 PR、定方向！]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[macOS] mac 清理系统数据]]></title>
-        <id>https://www.v2ex.com/t/1259932#reply6</id>
-        <link href="https://www.v2ex.com/t/1259932#reply6"/>
-        <updated>2026-11-26T02:47:53.000Z</updated>
-        <summary type="html"><![CDATA[直接用 claude 让它清理本地数据，效果就很好。之前用了好几个清理软件，都比较费事]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[股票] 纳指 etf513110 被交易所列入重点关注标的，咋整。]]></title>
-        <id>https://www.v2ex.com/t/1259931#reply1</id>
-        <link href="https://www.v2ex.com/t/1259931#reply1"/>
-        <updated>2026-11-26T02:44:16.000Z</updated>
-        <summary type="html"><![CDATA[纳指 etf513110 被交易所列入重点关注标的，手里有持仓，还能买么，还是要清仓？]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[推广] 接 Gemini 正价代充、黑五代付]]></title>
-        <id>https://www.v2ex.com/t/1259930#reply0</id>
-        <link href="https://www.v2ex.com/t/1259930#reply0"/>
-        <updated>2026-11-26T02:44:16.000Z</updated>
-        <summary type="html"><![CDATA[正价代充
-黑五 Pro 年卡代付 加 8%手续费
-正规美区信用卡，质保订阅
-开票加服务费
-绿泡联系方式：YzY0MDIwMjY=]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[程序员] 免费领 200%C6GM 的服务器]]></title>
-        <id>https://www.v2ex.com/t/1259929#reply1</id>
-        <link href="https://www.v2ex.com/t/1259929#reply1"/>
-        <updated>2026-11-26T02:44:07.000Z</updated>
-        <summary type="html"><![CDATA[free.nodaroo.com 通过 Discord 注册登录后，可以创建免费的服务器，用途不知，可以先领。创建好的服务器现目前提示节点被滥用，暂时不可用，不过在处理。感兴趣的大佬可以去薅]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享创造] 做了一个把 iPhone 变成收件箱的 App：选一个名字，拿到 yourname.stolnk.com，免登录收文件 + 一行 curl 把 AI 写的 HTML 直接推到手机看]]></title>
-        <id>https://www.v2ex.com/t/1259928#reply1</id>
-        <link href="https://www.v2ex.com/t/1259928#reply1"/>
-        <updated>2026-11-26T02:44:03.000Z</updated>
-        <summary type="html"><![CDATA[各位 V 友大家好，这是我独立开发的一个轻量级 iOS 工具 Stolnk，刚改成了免费下载，来分享一下，也欢迎大家顺手抢注一个自己喜欢的短子域名。
-为什么做这个？
-平时经常遇到两个很烦的场景：
-跨平台/跨网传文件到 iPhone：在 Windows、Linux 或公司电脑上想把大文件/原图传到手机，AirDrop 用不了，微信会压缩还要扫码登录，LocalSend 需要同局域网且双方装软件。
-在手机上看 AI 生成的 HTML / Markdown：用 Claude Code / Cursor 在电脑上生成了带排版的 HTML 报告或 Markdown 总结，想躺床上用手机看，发微信或邮箱要么变成源码，要么得打包解压。
-怎么用？
-装上 Stolnk，不需要注册账号、不需要邮箱密码，直接选一个名字，你的 iPhone 就拥有了一个专属收件地址：https://yourname.stolnk.com。
-浏览器发送（端到端加密）：任何人在任何电脑/手机浏览器打开这个网址，拖入文件即可。文件在发送方浏览器里用你 iPhone 安全隔区（Secure Enclave）的公钥加密，手机离线或没开 App 也会安全暂存，下次打开自动送达「收到的文件」文件夹。
-终端 / AI Agent 推送：直接一行命令即可投递，HTML 打开即按网页渲染，Markdown 自动排版：
-curl --fail-with-body -F "file=@report.html" https://yourname.stolnk.com
-
-https://github.com/landar26/stolnk-skill ，配置好后直接对 AI 说「把报告发到我手机」就行。
-关于安全与定价（坦诚说明）
-网站 /privacy 和工作原理页写了完整的加密边界：我们不吹“军用级加密”，也不说“零知识”（服务端能看到文件大小和时间戳）；发送页代码独立极简打包可审计；curl 通道和外链下载经过服务端内存/明文存储，都在界面旁明确标注了。
-完全无账号、无广告、无第三方统计 SDK。
-价格：App 免费下载使用（单文件 2GB，月流量 3GB，免费自定义子域名保留 7 天）；如果觉得好用，会员是 $1.99/年（国区约 12-15 元）或 $9.99 一次买断终身版，永久锁定你的自定义子域名、解锁 20GB 单文件 / 300GB 月流量、密码保护和对外生成下载链接。
-官网：https://stolnk.com
-https://apps.apple.com/app/id6798472788
-趁刚开放免费下载，很多好听的短前缀（3~4 字母或英文名）都还空着。欢迎大家试用拍砖，任何关于架构（Cloudflare Worker + R2 + Durable Object + Secure Enclave）或体验的问题我都在线回复！]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享发现] 20261126 移动领 0.5-9 元话费]]></title>
-        <id>https://www.v2ex.com/t/1259927#reply5</id>
-        <link href="https://www.v2ex.com/t/1259927#reply5"/>
-        <updated>2026-11-26T02:42:57.000Z</updated>
-        <summary type="html"><![CDATA[打开中国移动 APP - 下方中间点击“灵犀” - 发送口令“冬日宜进补”（今天 10 点开始）
-===========================
-也可以晚点去，直接拿 0.5 元兑换直接到账，不需要叠加充值]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享创造] [开源] 青幕 AI 写作 CE：专为长篇连载设计的本地写作工具，支持接入 Claude Code / Codex / Antigravity / Ollama]]></title>
-        <id>https://www.v2ex.com/t/1259925#reply1</id>
-        <link href="https://www.v2ex.com/t/1259925#reply1"/>
-        <updated>2026-11-26T02:39:23.000Z</updated>
-        <summary type="html"><![CDATA[写长篇小说时，用通用 AI 对话框最头疼的往往不是「写不出来」，而是写过几百章之后接不住前文：第一卷埋下的伏笔、人物早期的称呼、谁在场谁不在场，稍微一长 AI 就开始胡编，还得自己翻文档来回复制大纲和正文。
-最近从闭源前最后版本接手并持续维护了 青幕 AI 写作 CE（QMAI-CE）——一款面向百万字连载的开源桌面写作工具（GPL-3.0），目前移除了商业版账户体系与收费功能，书稿全部以 Markdown 保存在本地。
-项目地址：https://github.com/darknessomi/QMAI-CE
-https://github.com/darknessomi/QMAI-CE/releases/latest
-1. 直接复用你本机已经在用的 AI / CLI，不用重复折腾
-支持调用本机 CLI 工具：只要电脑上装好并登录了以下任意一款，就能在青幕里直接调用它续写或审稿（青幕负责把本章章纲、人物记忆和前文原句喂给它）：
-Claude Code (claude)
-Codex CLI (codex)
-Cursor CLI (cursor-agent)
-Antigravity CLI (agy)
-写完一章想换另一个 AI 审稿，面对的依然是同一部本地书稿，不用来回粘贴上下文。
-支持直连 API 与本地模型：兼容 OpenAI 接口，支持 OpenAI、Anthropic、Google Gemini、DeepSeek、Kimi、智谱 GLM，也支持 Ollama 本地运行。
-支持 MCP 接入：可以在外部 Agent 里直接发指令（例如「按章纲写第十二章，保存为草稿」），自动调用青幕流程并把草稿存回书稿。
-
-2. 长篇写到后半，也能有据可依
-本地全文检索 + 证据带出处（SAG2 + JEV）：
-移植自 Zleap-AI 的 SAG-Wiki（保留 MIT 许可），本地直接更新全文索引，建索引零模型调用（SAG2 团队在 M4 Pro 上测试 11,656 个段落建索引耗时约 2.36 秒；我们在 macOS 上用 26 章中文小说实测普通续写检索耗时 6.41 秒，自动带出 5 段原文进提示词）。
-能顺着人名与旧称（比如「阿九」与「九叔」）翻回几十章前的原句，连同出处一并带进续写提示词，随时可以跳转核对。
-修订旧章时，检索范围严格限制在当前章之前的定稿，避免后期设定剧透或污染历史时间线。
-区分「读者上帝视角」与「人物实际见闻」：
-审稿时对照人物当下的见闻和读者已知线索，排查是不是漏写了一场戏，或者某句对白说早了。
-3. 系统支持与下载提示
-支持 **Windows 11 (x64)、macOS 13+ (Apple Silicon M1 及以上)、Linux (Ubuntu 22.04+)**。
-macOS 提示「已损坏」说明：社区版安装包目前未经 Apple 公证，将 QMaiWrite.app 拖入「应用程序」后若遇到拦截，在终端执行以下两条命令添加本机临时签名并移除隔离标记即可：
-codesign --force --deep --sign - /Applications/QMaiWrite.app
-xattr -dr com.apple.quarantine /Applications/QMaiWrite.app
-
-项目衍生自 Yong Su 的 LLM Wiki，感谢原作者 Mochocyang、Zleap-AI (SAG2) 及相关开源参考项目（完整致谢见仓库 README）。
-欢迎同在折腾长篇写作或本地 Agent 工具链的 V 友试用和提 Issue：https://github.com/darknessomi/QMAI-CE/issues]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[问与答] 从 chatgpt 迁移到 gemini 全家桶]]></title>
-        <id>https://www.v2ex.com/t/1259924#reply8</id>
-        <link href="https://www.v2ex.com/t/1259924#reply8"/>
-        <updated>2026-11-26T02:38:18.000Z</updated>
-        <summary type="html"><![CDATA[第一直观感受, 日常从网页端使用 gemini, macos 端使用反重力, 这个字体是真的丑, openai 家的看着就很顺眼;
-gemini 模型太好了, 花了一天给之前 gpt6.2 sol 的屎山方案和代码擦屁股, 神清气爽;
-gemini 不支持三方工具使用订阅的额度, 看到有人说可以用 Paseo, 这个不会有风险吗?]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[问与答] 卑微的 plus 用户何去何从]]></title>
-        <id>https://www.v2ex.com/t/1259923#reply5</id>
-        <link href="https://www.v2ex.com/t/1259923#reply5"/>
-        <updated>2026-11-26T02:36:25.000Z</updated>
-        <summary type="html"><![CDATA[如题，现在 gpt plus140 的定价完全没有性价比了，看到站里有 80 的 team 有点心动，这种有坑吗，各位佬们接下来准备怎么选]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[推广] 做了一个日本动漫恋爱人格测试为核心的垂直工具站，探索自己的恋爱人格，很有意思，玩起来吧]]></title>
-        <id>https://www.v2ex.com/t/1259922#reply0</id>
-        <link href="https://www.v2ex.com/t/1259922#reply0"/>
-        <updated>2026-11-26T02:32:21.000Z</updated>
-        <summary type="html"><![CDATA[做了一个日本动漫恋爱人格测试为核心的垂直工具站，探索自己的恋爱人格，主要满足用户探索自己的恋爱人格、了解情感表达方式以及与朋友分享测试结果的需求。快来体验吧：https://dere-test.net]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[grok] Grok Bot 连接很不稳定，半通不通很磨人，大家是这样吗？]]></title>
-        <id>https://www.v2ex.com/t/1259921#reply1</id>
-        <link href="https://www.v2ex.com/t/1259921#reply1"/>
-        <updated>2026-11-26T02:31:20.000Z</updated>
-        <summary type="html"><![CDATA[已排除网络问题，以前版本用基本正常，现在发送大一点图片文件底部都有发送进度条来回转，让 bot 控制电脑提示不在线，设置成全局网络也不行，x 上有不少人反馈类似情况，大家用起来如何？有什么建议？]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享发现] 分享一个 Tampermonkey 替代品 Tweeks]]></title>
-        <id>https://www.v2ex.com/t/1259920#reply3</id>
-        <link href="https://www.v2ex.com/t/1259920#reply3"/>
-        <updated>2026-11-26T02:30:37.000Z</updated>
-        <summary type="html"><![CDATA[最近用 AI 生成 Tampermonkey userscript 感觉流程不太方便
-搜到了一个叫 Tweeks 的 AI-native 替代品
-可以直接在插件界面输入需求生成脚本（在这个产品里好像就叫 tweeks）
-于是果断把 Tampermonkey 换掉了]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享创造] 写了一个非常流畅的邮箱客户端 支持安卓、iOS]]></title>
-        <id>https://www.v2ex.com/t/1259919#reply1</id>
-        <link href="https://www.v2ex.com/t/1259919#reply1"/>
-        <updated>2026-11-26T02:28:08.000Z</updated>
-        <summary type="html"><![CDATA[Bind Mail 必得邮箱
-Bind Mail 是一款非常流畅的邮箱客户端，支持安卓、iPhone 和 iPad 等
-核心亮点
-多账号统一收件箱：一站式查看与管理多个邮箱账户，日常切换更顺畅。   
-极速响应与检索：流畅的交互与快捷查找体验，让日常收发与翻找更省心。   
-注重隐私与安全：重视连接安全与数据掌控感，带来更安心的通信体验。   
-清晰整理与聚焦：状态直观、层次分明，帮助你更快处理重点邮件。   
-清爽浅色界面：克制现代的视觉排版，兼顾阅读舒适度与操作效率。   
-适用场景
-日常个人邮件与多工作邮箱集中管理   
-希望保持收件箱整洁、减少杂乱干扰的用户   
-重视响应速度与通信隐私的日常办公与生活场景   
-立即下载 Bind Mail，开启更清爽、高效的邮箱体验。 
-注：
-目前邮箱登录一般需要授权码或者独立密码
-oauth(outlook 等)计划下一个版本支持
-下载
-iOS  https://apps.apple.com/cn/app/bind-mail/id6788962946
-android https://play.google.com/store/apps/details?id=com.bindoffice.mail]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[OpenAI] codex 这么占空间吗]]></title>
-        <id>https://www.v2ex.com/t/1259918#reply0</id>
-        <link href="https://www.v2ex.com/t/1259918#reply0"/>
-        <updated>2026-11-26T02:27:26.000Z</updated>
-        <summary type="html"><![CDATA[mac m2.
-Application Support/com.openai.codex
-两个目录块 200G 了
-有朋友清理过吗]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[推广] 做了个 ai 代充聚合网站，商家可以 free 提交你的商店]]></title>
-        <id>https://www.v2ex.com/t/1259917#reply0</id>
-        <link href="https://www.v2ex.com/t/1259917#reply0"/>
-        <updated>2026-11-26T02:26:42.000Z</updated>
-        <summary type="html"><![CDATA[最近做了个网站叫「订阅家」，把不同商家的 AI 会员报价放在同一页，方便按套餐比较。
-我想解决的是，同一个套餐只看价格很容易比错。有的是给自己的账号充值，有的是合租或者卡密，库存、到账时间和售后也各不相同。所以套餐页把这些信息放在报价旁边，另外标了最近更新时间。有历史记录的套餐也能看价格走势。
-可以直接看几个套餐：
-ChatGPT Plus：https://dingyuejia.com/product/chatgpt-plus
-Claude Pro：https://dingyuejia.com/product/claude-pro
-Google AI Pro：https://dingyuejia.com/product/gemini-advanced
-https://dingyuejia.com/
-查价不用登录，付款和售后由对应商家处理。报价和库存可能变化，最终以商家结算页为准。
-想听听大家的意见：如果两家报价差十几块，你最想先看到哪个信息？是充值方式、售后，还是这条报价什么时候更新的？ 我在考虑把最常用的几项放到手机端报价列表的前面。]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[数学] 黎曼猜想被 Claude 攻克了？]]></title>
-        <id>https://www.v2ex.com/t/1259916#reply5</id>
-        <link href="https://www.v2ex.com/t/1259916#reply5"/>
-        <updated>2026-11-26T02:22:39.000Z</updated>
-        <summary type="html"><![CDATA[最近刷到黎曼猜想被 Claude 证明了，已经通过 lean 检测；论文长达 25w 页；
-据说 P=NP 也要被 OpenAI 攻克，两者相等；]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享发现] 网易云音乐的操作越来越恶心 不开会员广告轰炸骚扰]]></title>
-        <id>https://www.v2ex.com/t/1259915#reply6</id>
-        <link href="https://www.v2ex.com/t/1259915#reply6"/>
-        <updated>2026-11-26T02:22:13.000Z</updated>
-        <summary type="html"><![CDATA[会员上个月到期，现在每天打开 APP，开屏广告 100%触发，进入主界面一直弹窗叫我续费
-恶心的时候，连续弹窗次数可达 5 次以上，连点击播放按钮的机会都没有，必须关闭续费窗口！！！]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享创造] 压缩图片、视频、音频的 App，很快、很多、很省]]></title>
-        <id>https://www.v2ex.com/t/1259913#reply1</id>
-        <link href="https://www.v2ex.com/t/1259913#reply1"/>
-        <updated>2026-11-26T02:19:47.000Z</updated>
-        <summary type="html"><![CDATA[压缩很快
-现在真的有点好用
-https://apps.apple.com/cn/app/%E6%89%B9%E9%87%8F%E8%A7%86%E9%A2%91%E5%8E%8B%E7%BC%A9-shrinkfile/id6755109910?platform=mac]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[Google Gemini] 今年新年时候的 100 刀年付的 Google 老会员,怎么开黑五优惠啊?]]></title>
-        <id>https://www.v2ex.com/t/1259908#reply1</id>
-        <link href="https://www.v2ex.com/t/1259908#reply1"/>
-        <updated>2026-11-26T02:13:40.000Z</updated>
-        <summary type="html"><![CDATA[害怕错过这波优惠, 但是手机上只有升级 ultra 没有续费 100$的选项啊.]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[推广] Infini 虚拟卡又能开了，实测美区 Apple Store 可用]]></title>
-        <id>https://www.v2ex.com/t/1259907#reply0</id>
-        <link href="https://www.v2ex.com/t/1259907#reply0"/>
-        <updated>2026-11-26T02:11:52.000Z</updated>
-        <summary type="html"><![CDATA[之前一直用美区 PayPal 付 Apple Store，丫给我封了正愁付款方式呢，发现这个渠道还可以，现在还有 ai 返现 30%和 100 刀消费 10 刀奖励。
-需要准备：
-护照照片
-外区地址证明
-我用的是之前的 N26 账单，正好废物利用。
-操作很简单：
-在美区商店下载 Infini
-用邮箱注册，填写验证码
-身份认证选择中国护照
-地址证明选择非美国地址，上传 N26 账单
-完成人脸识别
-审核通过后开基础卡
-绑定美区 Apple Store
-我这边两分钟左右就通过了，整个流程没什么难度。
-需要的话可以走我的邀请链接：
-注册 Infini
-有问题随时问]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[广州] 广州有没有治疗 睡眠少的医院]]></title>
-        <id>https://www.v2ex.com/t/1259906#reply31</id>
-        <link href="https://www.v2ex.com/t/1259906#reply31"/>
-        <updated>2026-11-26T02:11:45.000Z</updated>
-        <summary type="html"><![CDATA[现在睡眠很少，一天也就睡个六七个小时。晚上有时候很难入睡 再就是早上只要醒来就没什么困意]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享创造] SR-IOV 核显直通：MMIO 全是 FF，问题在 guest 里那份 i915]]></title>
-        <id>https://www.v2ex.com/t/1259905#reply3</id>
-        <link href="https://www.v2ex.com/t/1259905#reply3"/>
-        <updated>2026-11-26T02:11:01.000Z</updated>
-        <summary type="html"><![CDATA[NAS 虚拟机直通了 Intel 核显的一个 SR-IOV 虚拟功能，之前好好的，换内核之后播放和转码全走 CPU。vainfo 报 failed to initialize display，i915 的内核日志是：
-Device is non-operational; MMIO access returns 0xFFFFFFFF
-
-按这个现象，第一反应会是查 PCIe 模式、BAR 映射、subsystem ID。都不是。
-排查里被排除的方向
-lspci -k 看不到 Kernel driver in use，/sys/bus/pci/devices/0000:02:00.0/driver 不存在，但设备枚举正常、BAR 分配了 16 MB。
-宿主机上三块 VF 的 BAR 都正常分配，vfio-pci 绑定也对。
-同一批 VF 交给 Windows 虚拟机，设备管理器里显示 Intel(R) UHD Graphics 730。
-直通、IOMMU、硬件都没问题，差的只是 Linux guest 这一侧的驱动。
-真因：guest 里那份 i915 是内核自带的那份
-/lib/modules/6.18.18.c1186-trim/updates/dkms/ 是空的，而 /var/lib/dkms/i915-sriov-dkms/ 下只有 kernel-6.12.18-trim-x86_64 一个目录。这台机器换内核之前用的是项目编的 dkms 模块，换到 6.18 之后没有重编，悄悄落回内核自带的那份，而内核自带的 i915 不支持 VF。
-i915-sriov-dkms#420 里维护者给的就是这个答案：guest 的内核模块没有正确安装。
-不是改参数，是换版本
-先试了 pcie=1，无效。项目当时在用的 2025.07.22 版本，dkms.conf 里写着：
-BUILD_EXCLUSIVE_KERNEL="^6\.([8-9]|1[0-6])"
-
-6.18 被这个正则直接挡掉，dkms install 连编译都不开始。换成 2025.12.10.2（声明支持 6.12 到 6.18）才编过。装完 /dev/dri/ 里出现 renderD128，lspci 显示 Kernel driver in use: i915，vainfo 列出 38 个 HEVC/H264 profile。
-还有个服务重启的坑
-驱动好了之后，媒体服务的设置界面保存仍然失败。它在启动时扫描一次 GPU 并把结果缓存住，reload 驱动它不知道；systemctl restart 之后日志里才出现 gpu enable: true。
-边界
-guest 的内核版本正好落在项目声明的区间内、且不需要把 VF 交给虚拟机用时，内核自带的 i915 就够。一旦要让 VF 在 guest 里工作，宿主和 guest 两侧都得是这个项目的模块，而且每次换内核都要重编一次——这条比任何一次具体报错都值得记住。
-完整过程（含 dmesg、dkms 日志、版本对照）：
-https://35iter.cn/posts/sriov-igpu-guest-dkms]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享创造] 「今日世界」小更新：重做了手机端交互，顺便加上了美联储点阵图和海报分享]]></title>
-        <id>https://www.v2ex.com/t/1259904#reply0</id>
-        <link href="https://www.v2ex.com/t/1259904#reply0"/>
-        <updated>2026-11-26T02:10:12.000Z</updated>
-        <summary type="html"><![CDATA[https://world.acity.me/
-昨天发完帖之后收到不少建议（特别是老哥们反馈手机端下滑跟转地球打架、页面也太长），昨晚到今天顺手集中优化了一波，跟大家简单同步下：
-手机端整个重做了：改成底部 4 格 Tab 分页（地球 / 要闻 / 市场 / 数据），首屏五件大事改成横滑卡片，划哪张地球就跟着转过去；点进新闻也是全屏沉浸阅读，终于不用在手机上跟页面滚动打架了。
-加了美联储利率预期 & 官方点阵图：接了 Polymarket 和 Kalshi 的下次议息概率预期、后续几次会议路径，顺便把美联储官方 SEP 点阵图也画出来了，看宏观议息更直观。
-加了社交分享卡片：看哪条要闻不错，或者想发今天的早晚报给朋友，点详情里的分享按钮可以直接生成一张带二维码的竖版海报图。
-顺手放几张新截图，欢迎大家继续体验拍砖，遇到问题直接留言我接着改～
-手机端新版首屏：
-
-美联储利率预期与点阵图：
-
-站内一键生成的今日早报分享图：]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[推广] ChatGPT Plus/Pro 卡充、IOS 直充 ，欢迎 v 友咨询]]></title>
-        <id>https://www.v2ex.com/t/1259903#reply0</id>
-        <link href="https://www.v2ex.com/t/1259903#reply0"/>
-        <updated>2026-11-26T02:08:09.000Z</updated>
-        <summary type="html"><![CDATA[ChatGPT Plus 120
-Muse 10 亿 token 手搓成品号 20
-欢迎咨询
-可以 +v(备注: v2 ) : Y3hoODEyNzgzMzU3]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[分享创造] vibe 了一个日语五十音学习网站]]></title>
-        <id>https://www.v2ex.com/t/1259902#reply5</id>
-        <link href="https://www.v2ex.com/t/1259902#reply5"/>
-        <updated>2026-11-26T02:07:01.000Z</updated>
-        <summary type="html"><![CDATA[site: https://zhpencil.github.io/websites/kana/]]></summary>
-        <author>
-            <name>V2EX</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等]]></title>
-        <id>https://sspai.com/post/119560</id>
-        <link href="https://sspai.com/post/119560"/>
-        <updated>2026-11-26T00:08:07.000Z</updated>
-        <summary type="html"><![CDATA[阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。查看全文]]></summary>
-        <author>
-            <name>少数派编辑部</name>
         </author>
     </entry>
     <entry>
